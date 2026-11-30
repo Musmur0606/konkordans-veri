@@ -5,7 +5,7 @@
     "automatic": false
   },
   "created_at": "2026-11-07T19:11:54.000Z",
-  "updated_at": "2026-11-30T16:09:57.232Z",
+  "updated_at": "2026-11-30T16:17:43.241Z",
   "records": [
     {
       "id": "kavram-00000001",
@@ -4439,11 +4439,21 @@
           "added_at": "2026-11-15T17:54:21.340Z",
           "added_by": "Musmur0606",
           "event_id": "kavram-olay-00000201"
+        },
+        {
+          "verse": "4.122",
+          "start": 12,
+          "end": 45,
+          "origin": "admin_selection",
+          "text_field": "arh",
+          "added_at": "2026-11-30T16:17:43.241Z",
+          "added_by": "Musmur0606",
+          "event_id": "kavram-olay-00000461"
         }
       ],
       "notes": [],
       "created_at": "2026-11-15T17:54:21.340Z",
-      "updated_at": "2026-11-15T17:54:21.340Z",
+      "updated_at": "2026-11-30T16:17:43.241Z",
       "created_by": "Musmur0606",
       "updated_by": "Musmur0606"
     },
@@ -30901,6 +30911,77 @@
         "notes": [],
         "created_at": "2026-11-30T16:09:57.232Z",
         "updated_at": "2026-11-30T16:09:57.232Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      }
+    },
+    {
+      "id": "kavram-olay-00000461",
+      "type": "enrich",
+      "at": "2026-11-30T16:17:43.241Z",
+      "actor": "Musmur0606",
+      "record_id": "kavram-00000170",
+      "note": "",
+      "source": {
+        "verse": "4.122",
+        "start": 12,
+        "end": 45,
+        "origin": "admin_selection",
+        "text_field": "arh"
+      },
+      "before": {
+        "id": "kavram-00000170",
+        "arabic_text": "اٰمَنُوا وَعَمِلُوا الصَّالِحَاتِ",
+        "search_key": "امنوا وعملوا الصالحات",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "4.57",
+            "start": 12,
+            "end": 45,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-11-15T17:54:21.340Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000201"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-11-15T17:54:21.340Z",
+        "updated_at": "2026-11-15T17:54:21.340Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      },
+      "after": {
+        "id": "kavram-00000170",
+        "arabic_text": "اٰمَنُوا وَعَمِلُوا الصَّالِحَاتِ",
+        "search_key": "امنوا وعملوا الصالحات",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "4.57",
+            "start": 12,
+            "end": 45,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-11-15T17:54:21.340Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000201"
+          },
+          {
+            "verse": "4.122",
+            "start": 12,
+            "end": 45,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-11-30T16:17:43.241Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000461"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-11-15T17:54:21.340Z",
+        "updated_at": "2026-11-30T16:17:43.241Z",
         "created_by": "Musmur0606",
         "updated_by": "Musmur0606"
       }

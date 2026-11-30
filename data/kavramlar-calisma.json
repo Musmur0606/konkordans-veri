@@ -5,7 +5,7 @@
     "automatic": false
   },
   "created_at": "2026-11-07T19:11:54.000Z",
-  "updated_at": "2026-11-30T09:50:55.402Z",
+  "updated_at": "2026-11-30T09:51:36.545Z",
   "records": [
     {
       "id": "kavram-00000001",
@@ -8886,7 +8886,7 @@
       "id": "kavram-00000356",
       "arabic_text": "مَا يَضُرُّونَكَ",
       "search_key": "ما يضرونك",
-      "status": "active",
+      "status": "archived",
       "sources": [
         {
           "verse": "4.113",
@@ -8901,7 +8901,7 @@
       ],
       "notes": [],
       "created_at": "2026-11-30T09:50:55.402Z",
-      "updated_at": "2026-11-30T09:50:55.402Z",
+      "updated_at": "2026-11-30T09:51:36.545Z",
       "created_by": "Musmur0606",
       "updated_by": "Musmur0606"
     }
@@ -29303,6 +29303,61 @@
         "notes": [],
         "created_at": "2026-11-30T09:50:55.402Z",
         "updated_at": "2026-11-30T09:50:55.402Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      }
+    },
+    {
+      "id": "kavram-olay-00000437",
+      "type": "archive",
+      "at": "2026-11-30T09:51:36.545Z",
+      "actor": "Musmur0606",
+      "record_id": "kavram-00000356",
+      "note": "",
+      "source": null,
+      "before": {
+        "id": "kavram-00000356",
+        "arabic_text": "مَا يَضُرُّونَكَ",
+        "search_key": "ما يضرونك",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "4.113",
+            "start": 131,
+            "end": 147,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-11-30T09:50:55.402Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000436"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-11-30T09:50:55.402Z",
+        "updated_at": "2026-11-30T09:50:55.402Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      },
+      "after": {
+        "id": "kavram-00000356",
+        "arabic_text": "مَا يَضُرُّونَكَ",
+        "search_key": "ما يضرونك",
+        "status": "archived",
+        "sources": [
+          {
+            "verse": "4.113",
+            "start": 131,
+            "end": 147,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-11-30T09:50:55.402Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000436"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-11-30T09:50:55.402Z",
+        "updated_at": "2026-11-30T09:51:36.545Z",
         "created_by": "Musmur0606",
         "updated_by": "Musmur0606"
       }

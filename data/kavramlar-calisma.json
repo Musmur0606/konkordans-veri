@@ -5,7 +5,7 @@
     "automatic": false
   },
   "created_at": "2026-11-07T19:11:54.000Z",
-  "updated_at": "2026-11-30T17:45:26.464Z",
+  "updated_at": "2026-11-30T17:45:36.765Z",
   "records": [
     {
       "id": "kavram-00000001",
@@ -10028,7 +10028,7 @@
       "id": "kavram-00000400",
       "arabic_text": "خَبٖيرًا",
       "search_key": "خبيرا",
-      "status": "active",
+      "status": "archived",
       "sources": [
         {
           "verse": "4.128",
@@ -10043,7 +10043,7 @@
       ],
       "notes": [],
       "created_at": "2026-11-30T17:45:26.464Z",
-      "updated_at": "2026-11-30T17:45:26.464Z",
+      "updated_at": "2026-11-30T17:45:36.765Z",
       "created_by": "Musmur0606",
       "updated_by": "Musmur0606"
     }
@@ -33294,6 +33294,61 @@
         "notes": [],
         "created_at": "2026-11-30T17:45:26.464Z",
         "updated_at": "2026-11-30T17:45:26.464Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      }
+    },
+    {
+      "id": "kavram-olay-00000496",
+      "type": "archive",
+      "at": "2026-11-30T17:45:36.765Z",
+      "actor": "Musmur0606",
+      "record_id": "kavram-00000400",
+      "note": "",
+      "source": null,
+      "before": {
+        "id": "kavram-00000400",
+        "arabic_text": "خَبٖيرًا",
+        "search_key": "خبيرا",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "4.128",
+            "start": 249,
+            "end": 257,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-11-30T17:45:26.464Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000495"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-11-30T17:45:26.464Z",
+        "updated_at": "2026-11-30T17:45:26.464Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      },
+      "after": {
+        "id": "kavram-00000400",
+        "arabic_text": "خَبٖيرًا",
+        "search_key": "خبيرا",
+        "status": "archived",
+        "sources": [
+          {
+            "verse": "4.128",
+            "start": 249,
+            "end": 257,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-11-30T17:45:26.464Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000495"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-11-30T17:45:26.464Z",
+        "updated_at": "2026-11-30T17:45:36.765Z",
         "created_by": "Musmur0606",
         "updated_by": "Musmur0606"
       }

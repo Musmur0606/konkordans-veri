@@ -5,7 +5,7 @@
     "automatic": false
   },
   "created_at": "2026-11-07T19:11:54.000Z",
-  "updated_at": "2026-11-30T09:08:08.859Z",
+  "updated_at": "2026-11-30T09:47:13.611Z",
   "records": [
     {
       "id": "kavram-00000001",
@@ -7020,11 +7020,21 @@
           "added_at": "2026-11-22T18:18:46.614Z",
           "added_by": "Musmur0606",
           "event_id": "kavram-olay-00000321"
+        },
+        {
+          "verse": "4.113",
+          "start": 10,
+          "end": 24,
+          "origin": "admin_selection",
+          "text_field": "arh",
+          "added_at": "2026-11-30T09:47:13.611Z",
+          "added_by": "Musmur0606",
+          "event_id": "kavram-olay-00000433"
         }
       ],
       "notes": [],
       "created_at": "2026-11-22T18:18:46.614Z",
-      "updated_at": "2026-11-22T18:18:46.614Z",
+      "updated_at": "2026-11-30T09:47:13.611Z",
       "created_by": "Musmur0606",
       "updated_by": "Musmur0606"
     },
@@ -28978,6 +28988,77 @@
         "notes": [],
         "created_at": "2026-11-12T15:26:08.791Z",
         "updated_at": "2026-11-30T09:08:08.859Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      }
+    },
+    {
+      "id": "kavram-olay-00000433",
+      "type": "enrich",
+      "at": "2026-11-30T09:47:13.611Z",
+      "actor": "Musmur0606",
+      "record_id": "kavram-00000277",
+      "note": "",
+      "source": {
+        "verse": "4.113",
+        "start": 10,
+        "end": 24,
+        "origin": "admin_selection",
+        "text_field": "arh"
+      },
+      "before": {
+        "id": "kavram-00000277",
+        "arabic_text": "فَضْلُ اللّٰهِ",
+        "search_key": "فضل الله",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "4.83",
+            "start": 195,
+            "end": 209,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-11-22T18:18:46.614Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000321"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-11-22T18:18:46.614Z",
+        "updated_at": "2026-11-22T18:18:46.614Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      },
+      "after": {
+        "id": "kavram-00000277",
+        "arabic_text": "فَضْلُ اللّٰهِ",
+        "search_key": "فضل الله",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "4.83",
+            "start": 195,
+            "end": 209,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-11-22T18:18:46.614Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000321"
+          },
+          {
+            "verse": "4.113",
+            "start": 10,
+            "end": 24,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-11-30T09:47:13.611Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000433"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-11-22T18:18:46.614Z",
+        "updated_at": "2026-11-30T09:47:13.611Z",
         "created_by": "Musmur0606",
         "updated_by": "Musmur0606"
       }

@@ -5,7 +5,7 @@
     "automatic": false
   },
   "created_at": "2026-11-07T19:11:54.000Z",
-  "updated_at": "2026-12-01T17:04:20.205Z",
+  "updated_at": "2026-12-01T17:04:33.961Z",
   "records": [
     {
       "id": "kavram-00000001",
@@ -1432,11 +1432,21 @@
           "added_at": "2026-11-09T16:01:51.056Z",
           "added_by": "Musmur0606",
           "event_id": "kavram-olay-00000058"
+        },
+        {
+          "verse": "4.138",
+          "start": 39,
+          "end": 56,
+          "origin": "admin_selection",
+          "text_field": "arh",
+          "added_at": "2026-12-01T17:04:33.961Z",
+          "added_by": "Musmur0606",
+          "event_id": "kavram-olay-00000530"
         }
       ],
       "notes": [],
       "created_at": "2026-11-09T16:01:51.056Z",
-      "updated_at": "2026-11-09T16:01:51.056Z",
+      "updated_at": "2026-12-01T17:04:33.961Z",
       "created_by": "Musmur0606",
       "updated_by": "Musmur0606"
     },
@@ -35684,6 +35694,77 @@
         "notes": [],
         "created_at": "2026-11-16T16:33:48.548Z",
         "updated_at": "2026-12-01T17:04:20.205Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      }
+    },
+    {
+      "id": "kavram-olay-00000530",
+      "type": "enrich",
+      "at": "2026-12-01T17:04:33.961Z",
+      "actor": "Musmur0606",
+      "record_id": "kavram-00000051",
+      "note": "",
+      "source": {
+        "verse": "4.138",
+        "start": 39,
+        "end": 56,
+        "origin": "admin_selection",
+        "text_field": "arh"
+      },
+      "before": {
+        "id": "kavram-00000051",
+        "arabic_text": "عَذَابًا اَلٖيمًا",
+        "search_key": "عذابا اليما",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "4.18",
+            "start": 201,
+            "end": 218,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-11-09T16:01:51.056Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000058"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-11-09T16:01:51.056Z",
+        "updated_at": "2026-11-09T16:01:51.056Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      },
+      "after": {
+        "id": "kavram-00000051",
+        "arabic_text": "عَذَابًا اَلٖيمًا",
+        "search_key": "عذابا اليما",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "4.18",
+            "start": 201,
+            "end": 218,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-11-09T16:01:51.056Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000058"
+          },
+          {
+            "verse": "4.138",
+            "start": 39,
+            "end": 56,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-01T17:04:33.961Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000530"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-11-09T16:01:51.056Z",
+        "updated_at": "2026-12-01T17:04:33.961Z",
         "created_by": "Musmur0606",
         "updated_by": "Musmur0606"
       }

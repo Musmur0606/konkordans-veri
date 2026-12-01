@@ -5,7 +5,7 @@
     "automatic": false
   },
   "created_at": "2026-11-07T19:11:54.000Z",
-  "updated_at": "2026-12-01T16:34:20.249Z",
+  "updated_at": "2026-12-01T16:34:34.378Z",
   "records": [
     {
       "id": "kavram-00000001",
@@ -9297,11 +9297,21 @@
           "added_at": "2026-11-30T13:06:06.766Z",
           "added_by": "Musmur0606",
           "event_id": "kavram-olay-00000450"
+        },
+        {
+          "verse": "4.136",
+          "start": 242,
+          "end": 248,
+          "origin": "admin_selection",
+          "text_field": "arh",
+          "added_at": "2026-12-01T16:34:34.378Z",
+          "added_by": "Musmur0606",
+          "event_id": "kavram-olay-00000525"
         }
       ],
       "notes": [],
       "created_at": "2026-11-30T13:06:06.766Z",
-      "updated_at": "2026-11-30T13:06:06.766Z",
+      "updated_at": "2026-12-01T16:34:34.378Z",
       "created_by": "Musmur0606",
       "updated_by": "Musmur0606"
     },
@@ -35277,6 +35287,77 @@
         "notes": [],
         "created_at": "2026-12-01T16:34:20.249Z",
         "updated_at": "2026-12-01T16:34:20.249Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      }
+    },
+    {
+      "id": "kavram-olay-00000525",
+      "type": "enrich",
+      "at": "2026-12-01T16:34:34.378Z",
+      "actor": "Musmur0606",
+      "record_id": "kavram-00000366",
+      "note": "",
+      "source": {
+        "verse": "4.136",
+        "start": 242,
+        "end": 248,
+        "origin": "admin_selection",
+        "text_field": "arh"
+      },
+      "before": {
+        "id": "kavram-00000366",
+        "arabic_text": "ضَلَّ ",
+        "search_key": "ضل",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "4.116",
+            "start": 122,
+            "end": 128,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-11-30T13:06:06.766Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000450"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-11-30T13:06:06.766Z",
+        "updated_at": "2026-11-30T13:06:06.766Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      },
+      "after": {
+        "id": "kavram-00000366",
+        "arabic_text": "ضَلَّ ",
+        "search_key": "ضل",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "4.116",
+            "start": 122,
+            "end": 128,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-11-30T13:06:06.766Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000450"
+          },
+          {
+            "verse": "4.136",
+            "start": 242,
+            "end": 248,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-01T16:34:34.378Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000525"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-11-30T13:06:06.766Z",
+        "updated_at": "2026-12-01T16:34:34.378Z",
         "created_by": "Musmur0606",
         "updated_by": "Musmur0606"
       }

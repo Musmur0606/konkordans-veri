@@ -5,7 +5,7 @@
     "automatic": false
   },
   "created_at": "2026-11-07T19:11:54.000Z",
-  "updated_at": "2026-12-01T15:32:55.093Z",
+  "updated_at": "2026-12-01T15:33:07.962Z",
   "records": [
     {
       "id": "kavram-00000001",
@@ -91,11 +91,21 @@
           "added_at": "2026-11-08T10:21:54.689Z",
           "added_by": "Musmur0606",
           "event_id": "kavram-olay-00000004"
+        },
+        {
+          "verse": "4.131",
+          "start": 134,
+          "end": 150,
+          "origin": "admin_selection",
+          "text_field": "arh",
+          "added_at": "2026-12-01T15:33:07.962Z",
+          "added_by": "Musmur0606",
+          "event_id": "kavram-olay-00000503"
         }
       ],
       "notes": [],
       "created_at": "2026-11-08T10:21:54.689Z",
-      "updated_at": "2026-11-08T10:21:54.689Z",
+      "updated_at": "2026-12-01T15:33:07.962Z",
       "created_by": "Musmur0606",
       "updated_by": "Musmur0606"
     },
@@ -33838,6 +33848,77 @@
         "notes": [],
         "created_at": "2026-11-14T18:39:00.825Z",
         "updated_at": "2026-12-01T15:32:55.093Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      }
+    },
+    {
+      "id": "kavram-olay-00000503",
+      "type": "enrich",
+      "at": "2026-12-01T15:33:07.962Z",
+      "actor": "Musmur0606",
+      "record_id": "kavram-00000004",
+      "note": "",
+      "source": {
+        "verse": "4.131",
+        "start": 134,
+        "end": 150,
+        "origin": "admin_selection",
+        "text_field": "arh"
+      },
+      "before": {
+        "id": "kavram-00000004",
+        "arabic_text": "اتَّقُوا اللّٰهَ",
+        "search_key": "اتقوا الله",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "4.1",
+            "start": 157,
+            "end": 173,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-11-08T10:21:54.689Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000004"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-11-08T10:21:54.689Z",
+        "updated_at": "2026-11-08T10:21:54.689Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      },
+      "after": {
+        "id": "kavram-00000004",
+        "arabic_text": "اتَّقُوا اللّٰهَ",
+        "search_key": "اتقوا الله",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "4.1",
+            "start": 157,
+            "end": 173,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-11-08T10:21:54.689Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000004"
+          },
+          {
+            "verse": "4.131",
+            "start": 134,
+            "end": 150,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-01T15:33:07.962Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000503"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-11-08T10:21:54.689Z",
+        "updated_at": "2026-12-01T15:33:07.962Z",
         "created_by": "Musmur0606",
         "updated_by": "Musmur0606"
       }

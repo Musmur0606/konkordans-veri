@@ -5,7 +5,7 @@
     "automatic": false
   },
   "created_at": "2026-11-07T19:11:54.000Z",
-  "updated_at": "2026-12-05T15:22:51.746Z",
+  "updated_at": "2026-12-05T15:23:08.251Z",
   "records": [
     {
       "id": "kavram-00000001",
@@ -22,11 +22,21 @@
           "added_at": "2026-11-08T08:29:31.910Z",
           "added_by": "Musmur0606",
           "event_id": "kavram-olay-00000001"
+        },
+        {
+          "verse": "4.157",
+          "start": 41,
+          "end": 62,
+          "origin": "admin_selection",
+          "text_field": "arh",
+          "added_at": "2026-12-05T15:23:08.251Z",
+          "added_by": "Musmur0606",
+          "event_id": "kavram-olay-00000589"
         }
       ],
       "notes": [],
       "created_at": "2026-11-08T08:29:31.910Z",
-      "updated_at": "2026-11-08T08:29:31.910Z",
+      "updated_at": "2026-12-05T15:23:08.251Z",
       "created_by": "Musmur0606",
       "updated_by": "Musmur0606"
     },
@@ -40138,6 +40148,77 @@
         "notes": [],
         "created_at": "2026-12-05T15:22:51.746Z",
         "updated_at": "2026-12-05T15:22:51.746Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      }
+    },
+    {
+      "id": "kavram-olay-00000589",
+      "type": "enrich",
+      "at": "2026-12-05T15:23:08.251Z",
+      "actor": "Musmur0606",
+      "record_id": "kavram-00000001",
+      "note": "",
+      "source": {
+        "verse": "4.157",
+        "start": 41,
+        "end": 62,
+        "origin": "admin_selection",
+        "text_field": "arh"
+      },
+      "before": {
+        "id": "kavram-00000001",
+        "arabic_text": "عٖيسَى ابْنَ مَرْيَمَ",
+        "search_key": "عيسى ابن مريم",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "5.116",
+            "start": 25,
+            "end": 46,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-11-08T08:29:31.910Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000001"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-11-08T08:29:31.910Z",
+        "updated_at": "2026-11-08T08:29:31.910Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      },
+      "after": {
+        "id": "kavram-00000001",
+        "arabic_text": "عٖيسَى ابْنَ مَرْيَمَ",
+        "search_key": "عيسى ابن مريم",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "5.116",
+            "start": 25,
+            "end": 46,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-11-08T08:29:31.910Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000001"
+          },
+          {
+            "verse": "4.157",
+            "start": 41,
+            "end": 62,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-05T15:23:08.251Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000589"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-11-08T08:29:31.910Z",
+        "updated_at": "2026-12-05T15:23:08.251Z",
         "created_by": "Musmur0606",
         "updated_by": "Musmur0606"
       }

@@ -5,7 +5,7 @@
     "automatic": false
   },
   "created_at": "2026-11-07T19:11:54.000Z",
-  "updated_at": "2026-12-05T15:16:00.962Z",
+  "updated_at": "2026-12-05T15:16:54.178Z",
   "records": [
     {
       "id": "kavram-00000001",
@@ -1630,11 +1630,21 @@
           "added_at": "2026-11-30T09:07:15.208Z",
           "added_by": "Musmur0606",
           "event_id": "kavram-olay-00000431"
+        },
+        {
+          "verse": "4.156",
+          "start": 43,
+          "end": 54,
+          "origin": "admin_selection",
+          "text_field": "arh",
+          "added_at": "2026-12-05T15:16:54.178Z",
+          "added_by": "Musmur0606",
+          "event_id": "kavram-olay-00000587"
         }
       ],
       "notes": [],
       "created_at": "2026-11-12T15:25:13.516Z",
-      "updated_at": "2026-11-30T09:07:15.208Z",
+      "updated_at": "2026-12-05T15:16:54.178Z",
       "created_by": "Musmur0606",
       "updated_by": "Musmur0606"
     },
@@ -39975,6 +39985,97 @@
         "notes": [],
         "created_at": "2026-12-05T15:16:00.962Z",
         "updated_at": "2026-12-05T15:16:00.962Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      }
+    },
+    {
+      "id": "kavram-olay-00000587",
+      "type": "enrich",
+      "at": "2026-12-05T15:16:54.178Z",
+      "actor": "Musmur0606",
+      "record_id": "kavram-00000057",
+      "note": "",
+      "source": {
+        "verse": "4.156",
+        "start": 43,
+        "end": 54,
+        "origin": "admin_selection",
+        "text_field": "arh"
+      },
+      "before": {
+        "id": "kavram-00000057",
+        "arabic_text": "بُهْتَانًا ",
+        "search_key": "بهتانا",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "4.20",
+            "start": 138,
+            "end": 149,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-11-12T15:25:13.516Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000066"
+          },
+          {
+            "verse": "4.112",
+            "start": 83,
+            "end": 94,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-11-30T09:07:15.208Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000431"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-11-12T15:25:13.516Z",
+        "updated_at": "2026-11-30T09:07:15.208Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      },
+      "after": {
+        "id": "kavram-00000057",
+        "arabic_text": "بُهْتَانًا ",
+        "search_key": "بهتانا",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "4.20",
+            "start": 138,
+            "end": 149,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-11-12T15:25:13.516Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000066"
+          },
+          {
+            "verse": "4.112",
+            "start": 83,
+            "end": 94,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-11-30T09:07:15.208Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000431"
+          },
+          {
+            "verse": "4.156",
+            "start": 43,
+            "end": 54,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-05T15:16:54.178Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000587"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-11-12T15:25:13.516Z",
+        "updated_at": "2026-12-05T15:16:54.178Z",
         "created_by": "Musmur0606",
         "updated_by": "Musmur0606"
       }

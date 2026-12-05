@@ -5,7 +5,7 @@
     "automatic": false
   },
   "created_at": "2026-11-07T19:11:54.000Z",
-  "updated_at": "2026-12-05T16:51:10.510Z",
+  "updated_at": "2026-12-05T16:51:25.252Z",
   "records": [
     {
       "id": "kavram-00000001",
@@ -12057,6 +12057,29 @@
       "notes": [],
       "created_at": "2026-12-05T16:51:10.510Z",
       "updated_at": "2026-12-05T16:51:10.510Z",
+      "created_by": "Musmur0606",
+      "updated_by": "Musmur0606"
+    },
+    {
+      "id": "kavram-00000472",
+      "arabic_text": "اِبْرٰهٖيمَ ",
+      "search_key": "ابرهيم",
+      "status": "active",
+      "sources": [
+        {
+          "verse": "4.163",
+          "start": 107,
+          "end": 119,
+          "origin": "admin_selection",
+          "text_field": "arh",
+          "added_at": "2026-12-05T16:51:25.252Z",
+          "added_by": "Musmur0606",
+          "event_id": "kavram-olay-00000610"
+        }
+      ],
+      "notes": [],
+      "created_at": "2026-12-05T16:51:25.252Z",
+      "updated_at": "2026-12-05T16:51:25.252Z",
       "created_by": "Musmur0606",
       "updated_by": "Musmur0606"
     }
@@ -41929,6 +41952,45 @@
         "notes": [],
         "created_at": "2026-12-05T16:51:10.510Z",
         "updated_at": "2026-12-05T16:51:10.510Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      }
+    },
+    {
+      "id": "kavram-olay-00000610",
+      "type": "add",
+      "at": "2026-12-05T16:51:25.252Z",
+      "actor": "Musmur0606",
+      "record_id": "kavram-00000472",
+      "note": "",
+      "source": {
+        "verse": "4.163",
+        "start": 107,
+        "end": 119,
+        "origin": "admin_selection",
+        "text_field": "arh"
+      },
+      "before": null,
+      "after": {
+        "id": "kavram-00000472",
+        "arabic_text": "اِبْرٰهٖيمَ ",
+        "search_key": "ابرهيم",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "4.163",
+            "start": 107,
+            "end": 119,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-05T16:51:25.252Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000610"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-12-05T16:51:25.252Z",
+        "updated_at": "2026-12-05T16:51:25.252Z",
         "created_by": "Musmur0606",
         "updated_by": "Musmur0606"
       }

@@ -5,7 +5,7 @@
     "automatic": false
   },
   "created_at": "2026-11-07T19:11:54.000Z",
-  "updated_at": "2026-12-06T15:57:19.671Z",
+  "updated_at": "2026-12-06T15:57:41.758Z",
   "records": [
     {
       "id": "kavram-00000001",
@@ -5677,11 +5677,21 @@
           "added_at": "2026-11-21T15:52:36.075Z",
           "added_by": "Musmur0606",
           "event_id": "kavram-olay-00000242"
+        },
+        {
+          "verse": "4.175",
+          "start": 126,
+          "end": 147,
+          "origin": "admin_selection",
+          "text_field": "arh",
+          "added_at": "2026-12-06T15:57:41.758Z",
+          "added_by": "Musmur0606",
+          "event_id": "kavram-olay-00000682"
         }
       ],
       "notes": [],
       "created_at": "2026-11-21T15:52:36.075Z",
-      "updated_at": "2026-11-21T15:52:36.075Z",
+      "updated_at": "2026-12-06T15:57:41.758Z",
       "created_by": "Musmur0606",
       "updated_by": "Musmur0606"
     },
@@ -47350,6 +47360,77 @@
         "notes": [],
         "created_at": "2026-12-06T15:57:19.671Z",
         "updated_at": "2026-12-06T15:57:19.671Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      }
+    },
+    {
+      "id": "kavram-olay-00000682",
+      "type": "enrich",
+      "at": "2026-12-06T15:57:41.758Z",
+      "actor": "Musmur0606",
+      "record_id": "kavram-00000206",
+      "note": "",
+      "source": {
+        "verse": "4.175",
+        "start": 126,
+        "end": 147,
+        "origin": "admin_selection",
+        "text_field": "arh"
+      },
+      "before": {
+        "id": "kavram-00000206",
+        "arabic_text": "صِرَاطًا مُسْتَقٖيمًا",
+        "search_key": "صراطا مستقيما",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "4.68",
+            "start": 18,
+            "end": 39,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-11-21T15:52:36.075Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000242"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-11-21T15:52:36.075Z",
+        "updated_at": "2026-11-21T15:52:36.075Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      },
+      "after": {
+        "id": "kavram-00000206",
+        "arabic_text": "صِرَاطًا مُسْتَقٖيمًا",
+        "search_key": "صراطا مستقيما",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "4.68",
+            "start": 18,
+            "end": 39,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-11-21T15:52:36.075Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000242"
+          },
+          {
+            "verse": "4.175",
+            "start": 126,
+            "end": 147,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-06T15:57:41.758Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000682"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-11-21T15:52:36.075Z",
+        "updated_at": "2026-12-06T15:57:41.758Z",
         "created_by": "Musmur0606",
         "updated_by": "Musmur0606"
       }

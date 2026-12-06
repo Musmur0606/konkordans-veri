@@ -5,7 +5,7 @@
     "automatic": false
   },
   "created_at": "2026-11-07T19:11:54.000Z",
-  "updated_at": "2026-12-06T15:26:44.352Z",
+  "updated_at": "2026-12-06T15:27:02.656Z",
   "records": [
     {
       "id": "kavram-00000001",
@@ -11511,11 +11511,21 @@
           "added_at": "2026-12-04T17:48:58.675Z",
           "added_by": "Musmur0606",
           "event_id": "kavram-olay-00000567"
+        },
+        {
+          "verse": "4.173",
+          "start": 68,
+          "end": 75,
+          "origin": "admin_selection",
+          "text_field": "arh",
+          "added_at": "2026-12-06T15:27:02.656Z",
+          "added_by": "Musmur0606",
+          "event_id": "kavram-olay-00000666"
         }
       ],
       "notes": [],
       "created_at": "2026-12-04T17:48:58.675Z",
-      "updated_at": "2026-12-04T17:48:58.675Z",
+      "updated_at": "2026-12-06T15:27:02.656Z",
       "created_by": "Musmur0606",
       "updated_by": "Musmur0606"
     },
@@ -46085,6 +46095,77 @@
         "notes": [],
         "created_at": "2026-11-15T17:54:21.340Z",
         "updated_at": "2026-12-06T15:26:44.352Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      }
+    },
+    {
+      "id": "kavram-olay-00000666",
+      "type": "enrich",
+      "at": "2026-12-06T15:27:02.656Z",
+      "actor": "Musmur0606",
+      "record_id": "kavram-00000444",
+      "note": "",
+      "source": {
+        "verse": "4.173",
+        "start": 68,
+        "end": 75,
+        "origin": "admin_selection",
+        "text_field": "arh"
+      },
+      "before": {
+        "id": "kavram-00000444",
+        "arabic_text": "اُجُورَ",
+        "search_key": "اجور",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "4.152",
+            "start": 113,
+            "end": 120,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-04T17:48:58.675Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000567"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-12-04T17:48:58.675Z",
+        "updated_at": "2026-12-04T17:48:58.675Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      },
+      "after": {
+        "id": "kavram-00000444",
+        "arabic_text": "اُجُورَ",
+        "search_key": "اجور",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "4.152",
+            "start": 113,
+            "end": 120,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-04T17:48:58.675Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000567"
+          },
+          {
+            "verse": "4.173",
+            "start": 68,
+            "end": 75,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-06T15:27:02.656Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000666"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-12-04T17:48:58.675Z",
+        "updated_at": "2026-12-06T15:27:02.656Z",
         "created_by": "Musmur0606",
         "updated_by": "Musmur0606"
       }

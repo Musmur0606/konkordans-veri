@@ -5,7 +5,7 @@
     "automatic": false
   },
   "created_at": "2026-11-07T19:11:54.000Z",
-  "updated_at": "2026-12-06T15:58:05.531Z",
+  "updated_at": "2026-12-06T16:09:40.780Z",
   "records": [
     {
       "id": "kavram-00000001",
@@ -10266,11 +10266,21 @@
           "added_at": "2026-11-30T17:32:21.268Z",
           "added_by": "Musmur0606",
           "event_id": "kavram-olay-00000480"
+        },
+        {
+          "verse": "4.176",
+          "start": 0,
+          "end": 15,
+          "origin": "admin_selection",
+          "text_field": "arh",
+          "added_at": "2026-12-06T16:09:40.780Z",
+          "added_by": "Musmur0606",
+          "event_id": "kavram-olay-00000684"
         }
       ],
       "notes": [],
       "created_at": "2026-11-30T17:32:21.268Z",
-      "updated_at": "2026-11-30T17:32:21.268Z",
+      "updated_at": "2026-12-06T16:09:40.780Z",
       "created_by": "Musmur0606",
       "updated_by": "Musmur0606"
     },
@@ -47493,6 +47503,77 @@
         "notes": [],
         "created_at": "2026-12-06T15:58:05.531Z",
         "updated_at": "2026-12-06T15:58:05.531Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      }
+    },
+    {
+      "id": "kavram-olay-00000684",
+      "type": "enrich",
+      "at": "2026-12-06T16:09:40.780Z",
+      "actor": "Musmur0606",
+      "record_id": "kavram-00000389",
+      "note": "",
+      "source": {
+        "verse": "4.176",
+        "start": 0,
+        "end": 15,
+        "origin": "admin_selection",
+        "text_field": "arh"
+      },
+      "before": {
+        "id": "kavram-00000389",
+        "arabic_text": "يَسْتَفْتُونَكَ",
+        "search_key": "يستفتونك",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "4.127",
+            "start": 2,
+            "end": 17,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-11-30T17:32:21.268Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000480"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-11-30T17:32:21.268Z",
+        "updated_at": "2026-11-30T17:32:21.268Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      },
+      "after": {
+        "id": "kavram-00000389",
+        "arabic_text": "يَسْتَفْتُونَكَ",
+        "search_key": "يستفتونك",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "4.127",
+            "start": 2,
+            "end": 17,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-11-30T17:32:21.268Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000480"
+          },
+          {
+            "verse": "4.176",
+            "start": 0,
+            "end": 15,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-06T16:09:40.780Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000684"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-11-30T17:32:21.268Z",
+        "updated_at": "2026-12-06T16:09:40.780Z",
         "created_by": "Musmur0606",
         "updated_by": "Musmur0606"
       }

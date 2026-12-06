@@ -5,7 +5,7 @@
     "automatic": false
   },
   "created_at": "2026-11-07T19:11:54.000Z",
-  "updated_at": "2026-12-06T15:57:02.391Z",
+  "updated_at": "2026-12-06T15:57:19.671Z",
   "records": [
     {
       "id": "kavram-00000001",
@@ -13459,6 +13459,29 @@
       "notes": [],
       "created_at": "2026-12-06T15:57:02.391Z",
       "updated_at": "2026-12-06T15:57:02.391Z",
+      "created_by": "Musmur0606",
+      "updated_by": "Musmur0606"
+    },
+    {
+      "id": "kavram-00000526",
+      "arabic_text": "فَضْلٍ",
+      "search_key": "فضل",
+      "status": "active",
+      "sources": [
+        {
+          "verse": "4.175",
+          "start": 96,
+          "end": 102,
+          "origin": "admin_selection",
+          "text_field": "arh",
+          "added_at": "2026-12-06T15:57:19.671Z",
+          "added_by": "Musmur0606",
+          "event_id": "kavram-olay-00000681"
+        }
+      ],
+      "notes": [],
+      "created_at": "2026-12-06T15:57:19.671Z",
+      "updated_at": "2026-12-06T15:57:19.671Z",
       "created_by": "Musmur0606",
       "updated_by": "Musmur0606"
     }
@@ -47288,6 +47311,45 @@
         "notes": [],
         "created_at": "2026-12-06T15:57:02.391Z",
         "updated_at": "2026-12-06T15:57:02.391Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      }
+    },
+    {
+      "id": "kavram-olay-00000681",
+      "type": "add",
+      "at": "2026-12-06T15:57:19.671Z",
+      "actor": "Musmur0606",
+      "record_id": "kavram-00000526",
+      "note": "",
+      "source": {
+        "verse": "4.175",
+        "start": 96,
+        "end": 102,
+        "origin": "admin_selection",
+        "text_field": "arh"
+      },
+      "before": null,
+      "after": {
+        "id": "kavram-00000526",
+        "arabic_text": "فَضْلٍ",
+        "search_key": "فضل",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "4.175",
+            "start": 96,
+            "end": 102,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-06T15:57:19.671Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000681"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-12-06T15:57:19.671Z",
+        "updated_at": "2026-12-06T15:57:19.671Z",
         "created_by": "Musmur0606",
         "updated_by": "Musmur0606"
       }

@@ -5,7 +5,7 @@
     "automatic": false
   },
   "created_at": "2026-11-07T19:11:54.000Z",
-  "updated_at": "2026-12-06T16:10:10.176Z",
+  "updated_at": "2026-12-06T16:11:09.125Z",
   "records": [
     {
       "id": "kavram-00000001",
@@ -1018,11 +1018,21 @@
           "added_at": "2026-11-09T12:27:23.726Z",
           "added_by": "Musmur0606",
           "event_id": "kavram-olay-00000037"
+        },
+        {
+          "verse": "4.176",
+          "start": 313,
+          "end": 319,
+          "origin": "admin_selection",
+          "text_field": "arh",
+          "added_at": "2026-12-06T16:11:09.125Z",
+          "added_by": "Musmur0606",
+          "event_id": "kavram-olay-00000687"
         }
       ],
       "notes": [],
       "created_at": "2026-11-09T12:27:23.726Z",
-      "updated_at": "2026-11-09T12:27:23.726Z",
+      "updated_at": "2026-12-06T16:11:09.125Z",
       "created_by": "Musmur0606",
       "updated_by": "Musmur0606"
     },
@@ -47717,6 +47727,77 @@
         "notes": [],
         "created_at": "2026-12-06T16:10:10.176Z",
         "updated_at": "2026-12-06T16:10:10.176Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      }
+    },
+    {
+      "id": "kavram-olay-00000687",
+      "type": "enrich",
+      "at": "2026-12-06T16:11:09.125Z",
+      "actor": "Musmur0606",
+      "record_id": "kavram-00000033",
+      "note": "",
+      "source": {
+        "verse": "4.176",
+        "start": 313,
+        "end": 319,
+        "origin": "admin_selection",
+        "text_field": "arh"
+      },
+      "before": {
+        "id": "kavram-00000033",
+        "arabic_text": "حَظِّ ",
+        "search_key": "حظ",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "4.11",
+            "start": 55,
+            "end": 61,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-11-09T12:27:23.726Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000037"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-11-09T12:27:23.726Z",
+        "updated_at": "2026-11-09T12:27:23.726Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      },
+      "after": {
+        "id": "kavram-00000033",
+        "arabic_text": "حَظِّ ",
+        "search_key": "حظ",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "4.11",
+            "start": 55,
+            "end": 61,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-11-09T12:27:23.726Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000037"
+          },
+          {
+            "verse": "4.176",
+            "start": 313,
+            "end": 319,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-06T16:11:09.125Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000687"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-11-09T12:27:23.726Z",
+        "updated_at": "2026-12-06T16:11:09.125Z",
         "created_by": "Musmur0606",
         "updated_by": "Musmur0606"
       }

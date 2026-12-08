@@ -5,7 +5,7 @@
     "automatic": false
   },
   "created_at": "2026-11-07T19:11:54.000Z",
-  "updated_at": "2026-12-08T16:07:42.400Z",
+  "updated_at": "2026-12-08T16:07:59.627Z",
   "records": [
     {
       "id": "kavram-00000001",
@@ -8083,11 +8083,21 @@
           "added_at": "2026-11-25T17:01:23.555Z",
           "added_by": "Musmur0606",
           "event_id": "kavram-olay-00000350"
+        },
+        {
+          "verse": "3.7",
+          "start": 205,
+          "end": 217,
+          "origin": "admin_selection",
+          "text_field": "arh",
+          "added_at": "2026-12-08T16:07:59.627Z",
+          "added_by": "Musmur0606",
+          "event_id": "kavram-olay-00000711"
         }
       ],
       "notes": [],
       "created_at": "2026-11-25T17:01:23.555Z",
-      "updated_at": "2026-11-25T17:01:23.555Z",
+      "updated_at": "2026-12-08T16:07:59.627Z",
       "created_by": "Musmur0606",
       "updated_by": "Musmur0606"
     },
@@ -49275,6 +49285,77 @@
         "notes": [],
         "created_at": "2026-12-08T16:07:42.400Z",
         "updated_at": "2026-12-08T16:07:42.400Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      }
+    },
+    {
+      "id": "kavram-olay-00000711",
+      "type": "enrich",
+      "at": "2026-12-08T16:07:59.627Z",
+      "actor": "Musmur0606",
+      "record_id": "kavram-00000298",
+      "note": "",
+      "source": {
+        "verse": "3.7",
+        "start": 205,
+        "end": 217,
+        "origin": "admin_selection",
+        "text_field": "arh"
+      },
+      "before": {
+        "id": "kavram-00000298",
+        "arabic_text": "الْفِتْنَةِ ",
+        "search_key": "الفتنة",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "4.91",
+            "start": 99,
+            "end": 111,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-11-25T17:01:23.555Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000350"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-11-25T17:01:23.555Z",
+        "updated_at": "2026-11-25T17:01:23.555Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      },
+      "after": {
+        "id": "kavram-00000298",
+        "arabic_text": "الْفِتْنَةِ ",
+        "search_key": "الفتنة",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "4.91",
+            "start": 99,
+            "end": 111,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-11-25T17:01:23.555Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000350"
+          },
+          {
+            "verse": "3.7",
+            "start": 205,
+            "end": 217,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-08T16:07:59.627Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000711"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-11-25T17:01:23.555Z",
+        "updated_at": "2026-12-08T16:07:59.627Z",
         "created_by": "Musmur0606",
         "updated_by": "Musmur0606"
       }

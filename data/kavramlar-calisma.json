@@ -5,7 +5,7 @@
     "automatic": false
   },
   "created_at": "2026-11-07T19:11:54.000Z",
-  "updated_at": "2026-12-10T16:35:53.090Z",
+  "updated_at": "2026-12-10T16:36:17.724Z",
   "records": [
     {
       "id": "kavram-00000001",
@@ -13995,11 +13995,21 @@
           "added_at": "2026-12-08T15:59:11.212Z",
           "added_by": "Musmur0606",
           "event_id": "kavram-olay-00000704"
+        },
+        {
+          "verse": "3.18",
+          "start": 126,
+          "end": 147,
+          "origin": "admin_selection",
+          "text_field": "arh",
+          "added_at": "2026-12-10T16:36:17.724Z",
+          "added_by": "Musmur0606",
+          "event_id": "kavram-olay-00000766"
         }
       ],
       "notes": [],
       "created_at": "2026-12-08T15:59:11.212Z",
-      "updated_at": "2026-12-08T15:59:11.212Z",
+      "updated_at": "2026-12-10T16:36:17.724Z",
       "created_by": "Musmur0606",
       "updated_by": "Musmur0606"
     },
@@ -53068,6 +53078,77 @@
         "notes": [],
         "created_at": "2026-11-30T17:33:57.638Z",
         "updated_at": "2026-12-10T16:35:53.090Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      }
+    },
+    {
+      "id": "kavram-olay-00000766",
+      "type": "enrich",
+      "at": "2026-12-10T16:36:17.724Z",
+      "actor": "Musmur0606",
+      "record_id": "kavram-00000542",
+      "note": "",
+      "source": {
+        "verse": "3.18",
+        "start": 126,
+        "end": 147,
+        "origin": "admin_selection",
+        "text_field": "arh"
+      },
+      "before": {
+        "id": "kavram-00000542",
+        "arabic_text": "الْعَزٖيزُ الْحَكٖيمُ",
+        "search_key": "العزيز الحكيم",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "3.6",
+            "start": 82,
+            "end": 103,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-08T15:59:11.212Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000704"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-12-08T15:59:11.212Z",
+        "updated_at": "2026-12-08T15:59:11.212Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      },
+      "after": {
+        "id": "kavram-00000542",
+        "arabic_text": "الْعَزٖيزُ الْحَكٖيمُ",
+        "search_key": "العزيز الحكيم",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "3.6",
+            "start": 82,
+            "end": 103,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-08T15:59:11.212Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000704"
+          },
+          {
+            "verse": "3.18",
+            "start": 126,
+            "end": 147,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-10T16:36:17.724Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000766"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-12-08T15:59:11.212Z",
+        "updated_at": "2026-12-10T16:36:17.724Z",
         "created_by": "Musmur0606",
         "updated_by": "Musmur0606"
       }

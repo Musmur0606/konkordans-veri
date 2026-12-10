@@ -5,7 +5,7 @@
     "automatic": false
   },
   "created_at": "2026-11-07T19:11:54.000Z",
-  "updated_at": "2026-12-10T16:19:31.027Z",
+  "updated_at": "2026-12-10T16:20:14.565Z",
   "records": [
     {
       "id": "kavram-00000001",
@@ -14884,7 +14884,7 @@
       "id": "kavram-00000582",
       "arabic_text": "الصَّادِقٖينَ",
       "search_key": "الصادقين",
-      "status": "active",
+      "status": "archived",
       "sources": [
         {
           "verse": "3.17",
@@ -14899,7 +14899,7 @@
       ],
       "notes": [],
       "created_at": "2026-12-10T16:19:31.027Z",
-      "updated_at": "2026-12-10T16:19:31.027Z",
+      "updated_at": "2026-12-10T16:20:14.565Z",
       "created_by": "Musmur0606",
       "updated_by": "Musmur0606"
     }
@@ -52240,6 +52240,61 @@
         "notes": [],
         "created_at": "2026-12-10T16:19:31.027Z",
         "updated_at": "2026-12-10T16:19:31.027Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      }
+    },
+    {
+      "id": "kavram-olay-00000754",
+      "type": "archive",
+      "at": "2026-12-10T16:20:14.565Z",
+      "actor": "Musmur0606",
+      "record_id": "kavram-00000582",
+      "note": "",
+      "source": null,
+      "before": {
+        "id": "kavram-00000582",
+        "arabic_text": "الصَّادِقٖينَ",
+        "search_key": "الصادقين",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "3.17",
+            "start": 17,
+            "end": 30,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-10T16:19:31.027Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000753"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-12-10T16:19:31.027Z",
+        "updated_at": "2026-12-10T16:19:31.027Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      },
+      "after": {
+        "id": "kavram-00000582",
+        "arabic_text": "الصَّادِقٖينَ",
+        "search_key": "الصادقين",
+        "status": "archived",
+        "sources": [
+          {
+            "verse": "3.17",
+            "start": 17,
+            "end": 30,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-10T16:19:31.027Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000753"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-12-10T16:19:31.027Z",
+        "updated_at": "2026-12-10T16:20:14.565Z",
         "created_by": "Musmur0606",
         "updated_by": "Musmur0606"
       }

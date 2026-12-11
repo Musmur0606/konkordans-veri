@@ -5,7 +5,7 @@
     "automatic": false
   },
   "created_at": "2026-11-07T19:11:54.000Z",
-  "updated_at": "2026-12-11T11:01:59.045Z",
+  "updated_at": "2026-12-11T11:02:20.997Z",
   "records": [
     {
       "id": "kavram-00000001",
@@ -11274,11 +11274,21 @@
           "added_at": "2026-12-05T13:21:42.411Z",
           "added_by": "Musmur0606",
           "event_id": "kavram-olay-00000581"
+        },
+        {
+          "verse": "3.19",
+          "start": 168,
+          "end": 183,
+          "origin": "admin_selection",
+          "text_field": "arh",
+          "added_at": "2026-12-11T11:02:20.997Z",
+          "added_by": "Musmur0606",
+          "event_id": "kavram-olay-00000771"
         }
       ],
       "notes": [],
       "created_at": "2026-12-03T13:10:06.247Z",
-      "updated_at": "2026-12-05T13:21:42.411Z",
+      "updated_at": "2026-12-11T11:02:20.997Z",
       "created_by": "Musmur0606",
       "updated_by": "Musmur0606"
     },
@@ -53436,6 +53446,97 @@
         "notes": [],
         "created_at": "2026-12-11T11:01:59.045Z",
         "updated_at": "2026-12-11T11:01:59.045Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      }
+    },
+    {
+      "id": "kavram-olay-00000771",
+      "type": "enrich",
+      "at": "2026-12-11T11:02:20.997Z",
+      "actor": "Musmur0606",
+      "record_id": "kavram-00000425",
+      "note": "",
+      "source": {
+        "verse": "3.19",
+        "start": 168,
+        "end": 183,
+        "origin": "admin_selection",
+        "text_field": "arh"
+      },
+      "before": {
+        "id": "kavram-00000425",
+        "arabic_text": "اٰيَاتِ اللّٰهِ",
+        "search_key": "ايات الله",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "4.140",
+            "start": 63,
+            "end": 78,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-03T13:10:06.247Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000536"
+          },
+          {
+            "verse": "4.155",
+            "start": 47,
+            "end": 62,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-05T13:21:42.411Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000581"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-12-03T13:10:06.247Z",
+        "updated_at": "2026-12-05T13:21:42.411Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      },
+      "after": {
+        "id": "kavram-00000425",
+        "arabic_text": "اٰيَاتِ اللّٰهِ",
+        "search_key": "ايات الله",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "4.140",
+            "start": 63,
+            "end": 78,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-03T13:10:06.247Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000536"
+          },
+          {
+            "verse": "4.155",
+            "start": 47,
+            "end": 62,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-05T13:21:42.411Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000581"
+          },
+          {
+            "verse": "3.19",
+            "start": 168,
+            "end": 183,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-11T11:02:20.997Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000771"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-12-03T13:10:06.247Z",
+        "updated_at": "2026-12-11T11:02:20.997Z",
         "created_by": "Musmur0606",
         "updated_by": "Musmur0606"
       }

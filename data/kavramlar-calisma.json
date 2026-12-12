@@ -5,7 +5,7 @@
     "automatic": false
   },
   "created_at": "2026-11-07T19:11:54.000Z",
-  "updated_at": "2026-12-12T15:59:10.276Z",
+  "updated_at": "2026-12-12T16:00:36.100Z",
   "records": [
     {
       "id": "kavram-00000001",
@@ -15953,6 +15953,29 @@
       "notes": [],
       "created_at": "2026-12-12T15:59:10.276Z",
       "updated_at": "2026-12-12T15:59:10.276Z",
+      "created_by": "Musmur0606",
+      "updated_by": "Musmur0606"
+    },
+    {
+      "id": "kavram-00000624",
+      "arabic_text": "يَعْلَمُ مَا فِى السَّمٰوَاتِ وَمَا فِى الْاَرْضِ",
+      "search_key": "يعلم ما فى السموات وما فى الارض",
+      "status": "active",
+      "sources": [
+        {
+          "verse": "3.29",
+          "start": 75,
+          "end": 124,
+          "origin": "admin_selection",
+          "text_field": "arh",
+          "added_at": "2026-12-12T16:00:36.100Z",
+          "added_by": "Musmur0606",
+          "event_id": "kavram-olay-00000809"
+        }
+      ],
+      "notes": [],
+      "created_at": "2026-12-12T16:00:36.100Z",
+      "updated_at": "2026-12-12T16:00:36.100Z",
       "created_by": "Musmur0606",
       "updated_by": "Musmur0606"
     }
@@ -56038,6 +56061,45 @@
         "notes": [],
         "created_at": "2026-12-12T15:59:10.276Z",
         "updated_at": "2026-12-12T15:59:10.276Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      }
+    },
+    {
+      "id": "kavram-olay-00000809",
+      "type": "add",
+      "at": "2026-12-12T16:00:36.100Z",
+      "actor": "Musmur0606",
+      "record_id": "kavram-00000624",
+      "note": "",
+      "source": {
+        "verse": "3.29",
+        "start": 75,
+        "end": 124,
+        "origin": "admin_selection",
+        "text_field": "arh"
+      },
+      "before": null,
+      "after": {
+        "id": "kavram-00000624",
+        "arabic_text": "يَعْلَمُ مَا فِى السَّمٰوَاتِ وَمَا فِى الْاَرْضِ",
+        "search_key": "يعلم ما فى السموات وما فى الارض",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "3.29",
+            "start": 75,
+            "end": 124,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-12T16:00:36.100Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000809"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-12-12T16:00:36.100Z",
+        "updated_at": "2026-12-12T16:00:36.100Z",
         "created_by": "Musmur0606",
         "updated_by": "Musmur0606"
       }

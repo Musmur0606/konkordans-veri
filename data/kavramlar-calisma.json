@@ -5,7 +5,7 @@
     "automatic": false
   },
   "created_at": "2026-11-07T19:11:54.000Z",
-  "updated_at": "2026-12-12T10:16:39.961Z",
+  "updated_at": "2026-12-12T10:32:03.428Z",
   "records": [
     {
       "id": "kavram-00000001",
@@ -14354,11 +14354,21 @@
           "added_at": "2026-12-08T16:31:02.847Z",
           "added_by": "Musmur0606",
           "event_id": "kavram-olay-00000720"
+        },
+        {
+          "verse": "3.25",
+          "start": 38,
+          "end": 48,
+          "origin": "admin_selection",
+          "text_field": "arh",
+          "added_at": "2026-12-12T10:32:03.428Z",
+          "added_by": "Musmur0606",
+          "event_id": "kavram-olay-00000792"
         }
       ],
       "notes": [],
       "created_at": "2026-12-08T16:31:02.847Z",
-      "updated_at": "2026-12-08T16:31:02.847Z",
+      "updated_at": "2026-12-12T10:32:03.428Z",
       "created_by": "Musmur0606",
       "updated_by": "Musmur0606"
     },
@@ -54914,6 +54924,77 @@
         "notes": [],
         "created_at": "2026-12-12T10:16:39.961Z",
         "updated_at": "2026-12-12T10:16:39.961Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      }
+    },
+    {
+      "id": "kavram-olay-00000792",
+      "type": "enrich",
+      "at": "2026-12-12T10:32:03.428Z",
+      "actor": "Musmur0606",
+      "record_id": "kavram-00000555",
+      "note": "",
+      "source": {
+        "verse": "3.25",
+        "start": 38,
+        "end": 48,
+        "origin": "admin_selection",
+        "text_field": "arh"
+      },
+      "before": {
+        "id": "kavram-00000555",
+        "arabic_text": "لَا رَيْبَ",
+        "search_key": "لا ريب",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "3.9",
+            "start": 43,
+            "end": 53,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-08T16:31:02.847Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000720"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-12-08T16:31:02.847Z",
+        "updated_at": "2026-12-08T16:31:02.847Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      },
+      "after": {
+        "id": "kavram-00000555",
+        "arabic_text": "لَا رَيْبَ",
+        "search_key": "لا ريب",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "3.9",
+            "start": 43,
+            "end": 53,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-08T16:31:02.847Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000720"
+          },
+          {
+            "verse": "3.25",
+            "start": 38,
+            "end": 48,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-12T10:32:03.428Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000792"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-12-08T16:31:02.847Z",
+        "updated_at": "2026-12-12T10:32:03.428Z",
         "created_by": "Musmur0606",
         "updated_by": "Musmur0606"
       }

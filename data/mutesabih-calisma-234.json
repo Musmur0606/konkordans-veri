@@ -10,7 +10,7 @@
     "automatic": false
   },
   "created_at": "2026-11-07T18:20:28Z",
-  "updated_at": "2026-12-15T16:25:02.843Z",
+  "updated_at": "2026-12-15T16:34:06.980Z",
   "overrides": {
     "4.1": {
       "added": [
@@ -13074,6 +13074,19 @@
         "76.1",
         "76.2",
         "85.13"
+      ],
+      "removed": [],
+      "status": "review"
+    },
+    "3.60": {
+      "added": [
+        "2.147",
+        "3.62",
+        "4.166",
+        "6.114",
+        "10.94",
+        "10.108",
+        "18.29"
       ],
       "removed": [],
       "status": "review"
@@ -78187,6 +78200,48 @@
               "76.1",
               "76.2",
               "85.13"
+            ],
+            "removed": [],
+            "status": "review"
+          }
+        }
+      ]
+    },
+    {
+      "id": "efbea50b-4f1e-4cb3-bf35-8d7aac8de6c3",
+      "at": "2026-12-15T16:34:06.980Z",
+      "day_tr": "2026-12-15",
+      "actor": "Musmur0606",
+      "action": "add",
+      "scope": "draft234",
+      "source": "kullanici_calismasi",
+      "note": "",
+      "refs": [
+        "2.147",
+        "10.94",
+        "10.108",
+        "4.166",
+        "6.114",
+        "18.29",
+        "3.62"
+      ],
+      "changes": [
+        {
+          "main": "3.60",
+          "before": {
+            "added": [],
+            "removed": [],
+            "status": null
+          },
+          "after": {
+            "added": [
+              "2.147",
+              "3.62",
+              "4.166",
+              "6.114",
+              "10.94",
+              "10.108",
+              "18.29"
             ],
             "removed": [],
             "status": "review"

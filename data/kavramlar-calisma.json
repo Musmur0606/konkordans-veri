@@ -5,7 +5,7 @@
     "automatic": false
   },
   "created_at": "2026-11-07T19:11:54.000Z",
-  "updated_at": "2026-12-19T15:39:02.310Z",
+  "updated_at": "2026-12-19T15:45:11.457Z",
   "records": [
     {
       "id": "kavram-00000001",
@@ -17025,11 +17025,21 @@
           "added_at": "2026-12-12T17:39:18.849Z",
           "added_by": "Musmur0606",
           "event_id": "kavram-olay-00000847"
+        },
+        {
+          "verse": "3.78",
+          "start": 171,
+          "end": 190,
+          "origin": "admin_selection",
+          "text_field": "arh",
+          "added_at": "2026-12-19T15:45:11.457Z",
+          "added_by": "Musmur0606",
+          "event_id": "kavram-olay-00001025"
         }
       ],
       "notes": [],
       "created_at": "2026-12-12T17:39:18.849Z",
-      "updated_at": "2026-12-12T17:39:18.849Z",
+      "updated_at": "2026-12-19T15:45:11.457Z",
       "created_by": "Musmur0606",
       "updated_by": "Musmur0606"
     },
@@ -70810,6 +70820,77 @@
         "notes": [],
         "created_at": "2026-12-19T15:39:02.310Z",
         "updated_at": "2026-12-19T15:39:02.310Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      }
+    },
+    {
+      "id": "kavram-olay-00001025",
+      "type": "enrich",
+      "at": "2026-12-19T15:45:11.457Z",
+      "actor": "Musmur0606",
+      "record_id": "kavram-00000652",
+      "note": "",
+      "source": {
+        "verse": "3.78",
+        "start": 171,
+        "end": 190,
+        "origin": "admin_selection",
+        "text_field": "arh"
+      },
+      "before": {
+        "id": "kavram-00000652",
+        "arabic_text": "مِنْ عِنْدِ اللّٰهِ",
+        "search_key": "من عند الله",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "3.37",
+            "start": 221,
+            "end": 240,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-12T17:39:18.849Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000847"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-12-12T17:39:18.849Z",
+        "updated_at": "2026-12-12T17:39:18.849Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      },
+      "after": {
+        "id": "kavram-00000652",
+        "arabic_text": "مِنْ عِنْدِ اللّٰهِ",
+        "search_key": "من عند الله",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "3.37",
+            "start": 221,
+            "end": 240,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-12T17:39:18.849Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000847"
+          },
+          {
+            "verse": "3.78",
+            "start": 171,
+            "end": 190,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-19T15:45:11.457Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00001025"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-12-12T17:39:18.849Z",
+        "updated_at": "2026-12-19T15:45:11.457Z",
         "created_by": "Musmur0606",
         "updated_by": "Musmur0606"
       }

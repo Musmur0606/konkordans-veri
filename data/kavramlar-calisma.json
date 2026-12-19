@@ -5,7 +5,7 @@
     "automatic": false
   },
   "created_at": "2026-11-07T19:11:54.000Z",
-  "updated_at": "2026-12-19T17:13:45.289Z",
+  "updated_at": "2026-12-19T17:14:06.138Z",
   "records": [
     {
       "id": "kavram-00000001",
@@ -12850,11 +12850,21 @@
           "added_at": "2026-12-05T16:52:35.014Z",
           "added_by": "Musmur0606",
           "event_id": "kavram-olay-00000615"
+        },
+        {
+          "verse": "3.84",
+          "start": 157,
+          "end": 163,
+          "origin": "admin_selection",
+          "text_field": "arh",
+          "added_at": "2026-12-19T17:14:06.138Z",
+          "added_by": "Musmur0606",
+          "event_id": "kavram-olay-00001057"
         }
       ],
       "notes": [],
       "created_at": "2026-12-05T16:52:35.014Z",
-      "updated_at": "2026-12-05T16:52:35.014Z",
+      "updated_at": "2026-12-19T17:14:06.138Z",
       "created_by": "Musmur0606",
       "updated_by": "Musmur0606"
     },
@@ -73024,6 +73034,77 @@
         "notes": [],
         "created_at": "2026-12-19T17:13:45.289Z",
         "updated_at": "2026-12-19T17:13:45.289Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      }
+    },
+    {
+      "id": "kavram-olay-00001057",
+      "type": "enrich",
+      "at": "2026-12-19T17:14:06.138Z",
+      "actor": "Musmur0606",
+      "record_id": "kavram-00000477",
+      "note": "",
+      "source": {
+        "verse": "3.84",
+        "start": 157,
+        "end": 163,
+        "origin": "admin_selection",
+        "text_field": "arh"
+      },
+      "before": {
+        "id": "kavram-00000477",
+        "arabic_text": "عٖيسٰى",
+        "search_key": "عيسى",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "4.163",
+            "start": 173,
+            "end": 179,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-05T16:52:35.014Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000615"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-12-05T16:52:35.014Z",
+        "updated_at": "2026-12-05T16:52:35.014Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      },
+      "after": {
+        "id": "kavram-00000477",
+        "arabic_text": "عٖيسٰى",
+        "search_key": "عيسى",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "4.163",
+            "start": 173,
+            "end": 179,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-05T16:52:35.014Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000615"
+          },
+          {
+            "verse": "3.84",
+            "start": 157,
+            "end": 163,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-19T17:14:06.138Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00001057"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-12-05T16:52:35.014Z",
+        "updated_at": "2026-12-19T17:14:06.138Z",
         "created_by": "Musmur0606",
         "updated_by": "Musmur0606"
       }

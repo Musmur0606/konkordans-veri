@@ -5,7 +5,7 @@
     "automatic": false
   },
   "created_at": "2026-11-07T19:11:54.000Z",
-  "updated_at": "2026-12-19T17:11:55.282Z",
+  "updated_at": "2026-12-19T17:12:16.477Z",
   "records": [
     {
       "id": "kavram-00000001",
@@ -12718,11 +12718,21 @@
           "added_at": "2026-12-05T16:51:38.148Z",
           "added_by": "Musmur0606",
           "event_id": "kavram-olay-00000611"
+        },
+        {
+          "verse": "3.84",
+          "start": 84,
+          "end": 95,
+          "origin": "admin_selection",
+          "text_field": "arh",
+          "added_at": "2026-12-19T17:12:16.477Z",
+          "added_by": "Musmur0606",
+          "event_id": "kavram-olay-00001052"
         }
       ],
       "notes": [],
       "created_at": "2026-12-05T16:51:38.148Z",
-      "updated_at": "2026-12-05T16:51:38.148Z",
+      "updated_at": "2026-12-19T17:12:16.477Z",
       "created_by": "Musmur0606",
       "updated_by": "Musmur0606"
     },
@@ -72638,6 +72648,77 @@
         "notes": [],
         "created_at": "2026-12-17T13:50:54.363Z",
         "updated_at": "2026-12-19T17:11:55.282Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      }
+    },
+    {
+      "id": "kavram-olay-00001052",
+      "type": "enrich",
+      "at": "2026-12-19T17:12:16.477Z",
+      "actor": "Musmur0606",
+      "record_id": "kavram-00000473",
+      "note": "",
+      "source": {
+        "verse": "3.84",
+        "start": 84,
+        "end": 95,
+        "origin": "admin_selection",
+        "text_field": "arh"
+      },
+      "before": {
+        "id": "kavram-00000473",
+        "arabic_text": "اِسْمٰعٖيلَ",
+        "search_key": "اسمعيل",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "4.163",
+            "start": 121,
+            "end": 132,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-05T16:51:38.148Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000611"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-12-05T16:51:38.148Z",
+        "updated_at": "2026-12-05T16:51:38.148Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      },
+      "after": {
+        "id": "kavram-00000473",
+        "arabic_text": "اِسْمٰعٖيلَ",
+        "search_key": "اسمعيل",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "4.163",
+            "start": 121,
+            "end": 132,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-05T16:51:38.148Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000611"
+          },
+          {
+            "verse": "3.84",
+            "start": 84,
+            "end": 95,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-19T17:12:16.477Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00001052"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-12-05T16:51:38.148Z",
+        "updated_at": "2026-12-19T17:12:16.477Z",
         "created_by": "Musmur0606",
         "updated_by": "Musmur0606"
       }

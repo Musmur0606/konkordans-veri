@@ -5,7 +5,7 @@
     "automatic": false
   },
   "created_at": "2026-11-07T19:11:54.000Z",
-  "updated_at": "2026-12-19T15:45:11.457Z",
+  "updated_at": "2026-12-19T15:45:31.546Z",
   "records": [
     {
       "id": "kavram-00000001",
@@ -4408,11 +4408,21 @@
           "added_at": "2026-12-17T16:18:12.608Z",
           "added_by": "Musmur0606",
           "event_id": "kavram-olay-00001010"
+        },
+        {
+          "verse": "3.78",
+          "start": 218,
+          "end": 228,
+          "origin": "admin_selection",
+          "text_field": "arh",
+          "added_at": "2026-12-19T15:45:31.546Z",
+          "added_by": "Musmur0606",
+          "event_id": "kavram-olay-00001026"
         }
       ],
       "notes": [],
       "created_at": "2026-11-15T16:28:14.179Z",
-      "updated_at": "2026-12-17T16:18:12.608Z",
+      "updated_at": "2026-12-19T15:45:31.546Z",
       "created_by": "Musmur0606",
       "updated_by": "Musmur0606"
     },
@@ -70891,6 +70901,97 @@
         "notes": [],
         "created_at": "2026-12-12T17:39:18.849Z",
         "updated_at": "2026-12-19T15:45:11.457Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      }
+    },
+    {
+      "id": "kavram-olay-00001026",
+      "type": "enrich",
+      "at": "2026-12-19T15:45:31.546Z",
+      "actor": "Musmur0606",
+      "record_id": "kavram-00000153",
+      "note": "",
+      "source": {
+        "verse": "3.78",
+        "start": 218,
+        "end": 228,
+        "origin": "admin_selection",
+        "text_field": "arh"
+      },
+      "before": {
+        "id": "kavram-00000153",
+        "arabic_text": "الْكَذِبَ ",
+        "search_key": "الكذب",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "4.50",
+            "start": 42,
+            "end": 52,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-11-15T16:28:14.179Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000178"
+          },
+          {
+            "verse": "3.75",
+            "start": 276,
+            "end": 286,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-17T16:18:12.608Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00001010"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-11-15T16:28:14.179Z",
+        "updated_at": "2026-12-17T16:18:12.608Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      },
+      "after": {
+        "id": "kavram-00000153",
+        "arabic_text": "الْكَذِبَ ",
+        "search_key": "الكذب",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "4.50",
+            "start": 42,
+            "end": 52,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-11-15T16:28:14.179Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000178"
+          },
+          {
+            "verse": "3.75",
+            "start": 276,
+            "end": 286,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-17T16:18:12.608Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00001010"
+          },
+          {
+            "verse": "3.78",
+            "start": 218,
+            "end": 228,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-19T15:45:31.546Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00001026"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-11-15T16:28:14.179Z",
+        "updated_at": "2026-12-19T15:45:31.546Z",
         "created_by": "Musmur0606",
         "updated_by": "Musmur0606"
       }

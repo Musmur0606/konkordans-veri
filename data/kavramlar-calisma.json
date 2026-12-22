@@ -5,7 +5,7 @@
     "automatic": false
   },
   "created_at": "2026-11-07T19:11:54.000Z",
-  "updated_at": "2026-12-22T10:50:19.688Z",
+  "updated_at": "2026-12-22T10:51:33.288Z",
   "records": [
     {
       "id": "kavram-00000001",
@@ -21499,6 +21499,29 @@
       "notes": [],
       "created_at": "2026-12-22T10:49:57.252Z",
       "updated_at": "2026-12-22T10:49:57.252Z",
+      "created_by": "Musmur0606",
+      "updated_by": "Musmur0606"
+    },
+    {
+      "id": "kavram-00000836",
+      "arabic_text": "اِنْ كُنْتُمْ صَادِقٖينَ",
+      "search_key": "ان كنتم صادقين",
+      "status": "active",
+      "sources": [
+        {
+          "verse": "3.93",
+          "start": 179,
+          "end": 203,
+          "origin": "admin_selection",
+          "text_field": "arh",
+          "added_at": "2026-12-22T10:51:33.288Z",
+          "added_by": "Musmur0606",
+          "event_id": "kavram-olay-00001090"
+        }
+      ],
+      "notes": [],
+      "created_at": "2026-12-22T10:51:33.288Z",
+      "updated_at": "2026-12-22T10:51:33.288Z",
       "created_by": "Musmur0606",
       "updated_by": "Musmur0606"
     }
@@ -75379,6 +75402,45 @@
         "notes": [],
         "created_at": "2026-12-17T12:55:08.718Z",
         "updated_at": "2026-12-22T10:50:19.688Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      }
+    },
+    {
+      "id": "kavram-olay-00001090",
+      "type": "add",
+      "at": "2026-12-22T10:51:33.288Z",
+      "actor": "Musmur0606",
+      "record_id": "kavram-00000836",
+      "note": "",
+      "source": {
+        "verse": "3.93",
+        "start": 179,
+        "end": 203,
+        "origin": "admin_selection",
+        "text_field": "arh"
+      },
+      "before": null,
+      "after": {
+        "id": "kavram-00000836",
+        "arabic_text": "اِنْ كُنْتُمْ صَادِقٖينَ",
+        "search_key": "ان كنتم صادقين",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "3.93",
+            "start": 179,
+            "end": 203,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-22T10:51:33.288Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00001090"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-12-22T10:51:33.288Z",
+        "updated_at": "2026-12-22T10:51:33.288Z",
         "created_by": "Musmur0606",
         "updated_by": "Musmur0606"
       }

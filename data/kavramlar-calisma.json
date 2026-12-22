@@ -5,7 +5,7 @@
     "automatic": false
   },
   "created_at": "2026-11-07T19:11:54.000Z",
-  "updated_at": "2026-12-22T10:49:57.252Z",
+  "updated_at": "2026-12-22T10:50:19.688Z",
   "records": [
     {
       "id": "kavram-00000001",
@@ -19384,11 +19384,21 @@
           "added_at": "2026-12-17T12:55:08.718Z",
           "added_by": "Musmur0606",
           "event_id": "kavram-olay-00000969"
+        },
+        {
+          "verse": "3.93",
+          "start": 125,
+          "end": 138,
+          "origin": "admin_selection",
+          "text_field": "arh",
+          "added_at": "2026-12-22T10:50:19.688Z",
+          "added_by": "Musmur0606",
+          "event_id": "kavram-olay-00001089"
         }
       ],
       "notes": [],
       "created_at": "2026-12-17T12:55:08.718Z",
-      "updated_at": "2026-12-17T12:55:08.718Z",
+      "updated_at": "2026-12-22T10:50:19.688Z",
       "created_by": "Musmur0606",
       "updated_by": "Musmur0606"
     },
@@ -75298,6 +75308,77 @@
         "notes": [],
         "created_at": "2026-12-22T10:49:57.252Z",
         "updated_at": "2026-12-22T10:49:57.252Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      }
+    },
+    {
+      "id": "kavram-olay-00001089",
+      "type": "enrich",
+      "at": "2026-12-22T10:50:19.688Z",
+      "actor": "Musmur0606",
+      "record_id": "kavram-00000745",
+      "note": "",
+      "source": {
+        "verse": "3.93",
+        "start": 125,
+        "end": 138,
+        "origin": "admin_selection",
+        "text_field": "arh"
+      },
+      "before": {
+        "id": "kavram-00000745",
+        "arabic_text": "التَّوْرٰیةُ ",
+        "search_key": "التوریة",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "3.65",
+            "start": 72,
+            "end": 85,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-17T12:55:08.718Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000969"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-12-17T12:55:08.718Z",
+        "updated_at": "2026-12-17T12:55:08.718Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      },
+      "after": {
+        "id": "kavram-00000745",
+        "arabic_text": "التَّوْرٰیةُ ",
+        "search_key": "التوریة",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "3.65",
+            "start": 72,
+            "end": 85,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-17T12:55:08.718Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000969"
+          },
+          {
+            "verse": "3.93",
+            "start": 125,
+            "end": 138,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-22T10:50:19.688Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00001089"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-12-17T12:55:08.718Z",
+        "updated_at": "2026-12-22T10:50:19.688Z",
         "created_by": "Musmur0606",
         "updated_by": "Musmur0606"
       }

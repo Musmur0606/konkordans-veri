@@ -5,7 +5,7 @@
     "automatic": false
   },
   "created_at": "2026-11-07T19:11:54.000Z",
-  "updated_at": "2026-12-23T18:03:30.324Z",
+  "updated_at": "2026-12-23T18:04:30.093Z",
   "records": [
     {
       "id": "kavram-00000001",
@@ -5806,11 +5806,21 @@
           "added_at": "2026-11-16T17:14:48.524Z",
           "added_by": "Musmur0606",
           "event_id": "kavram-olay-00000233"
+        },
+        {
+          "verse": "3.117",
+          "start": 108,
+          "end": 129,
+          "origin": "admin_selection",
+          "text_field": "arh",
+          "added_at": "2026-12-23T18:04:30.093Z",
+          "added_by": "Musmur0606",
+          "event_id": "kavram-olay-00001203"
         }
       ],
       "notes": [],
       "created_at": "2026-11-16T17:14:48.524Z",
-      "updated_at": "2026-11-16T17:14:48.524Z",
+      "updated_at": "2026-12-23T18:04:30.093Z",
       "created_by": "Musmur0606",
       "updated_by": "Musmur0606"
     },
@@ -83747,6 +83757,77 @@
         "notes": [],
         "created_at": "2026-12-23T18:03:30.324Z",
         "updated_at": "2026-12-23T18:03:30.324Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      }
+    },
+    {
+      "id": "kavram-olay-00001203",
+      "type": "enrich",
+      "at": "2026-12-23T18:04:30.093Z",
+      "actor": "Musmur0606",
+      "record_id": "kavram-00000199",
+      "note": "",
+      "source": {
+        "verse": "3.117",
+        "start": 108,
+        "end": 129,
+        "origin": "admin_selection",
+        "text_field": "arh"
+      },
+      "before": {
+        "id": "kavram-00000199",
+        "arabic_text": "ظَلَمُوا اَنْفُسَهُمْ",
+        "search_key": "ظلموا انفسهم",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "4.64",
+            "start": 87,
+            "end": 108,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-11-16T17:14:48.524Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000233"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-11-16T17:14:48.524Z",
+        "updated_at": "2026-11-16T17:14:48.524Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      },
+      "after": {
+        "id": "kavram-00000199",
+        "arabic_text": "ظَلَمُوا اَنْفُسَهُمْ",
+        "search_key": "ظلموا انفسهم",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "4.64",
+            "start": 87,
+            "end": 108,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-11-16T17:14:48.524Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000233"
+          },
+          {
+            "verse": "3.117",
+            "start": 108,
+            "end": 129,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-23T18:04:30.093Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00001203"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-11-16T17:14:48.524Z",
+        "updated_at": "2026-12-23T18:04:30.093Z",
         "created_by": "Musmur0606",
         "updated_by": "Musmur0606"
       }

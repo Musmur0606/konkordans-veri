@@ -5,7 +5,7 @@
     "automatic": false
   },
   "created_at": "2026-11-07T19:11:54.000Z",
-  "updated_at": "2026-12-23T15:51:15.054Z",
+  "updated_at": "2026-12-23T15:52:07.174Z",
   "records": [
     {
       "id": "kavram-00000001",
@@ -21864,11 +21864,21 @@
           "added_at": "2026-12-22T11:47:59.389Z",
           "added_by": "Musmur0606",
           "event_id": "kavram-olay-00001103"
+        },
+        {
+          "verse": "3.108",
+          "start": 88,
+          "end": 98,
+          "origin": "admin_selection",
+          "text_field": "arh",
+          "added_at": "2026-12-23T15:52:07.174Z",
+          "added_by": "Musmur0606",
+          "event_id": "kavram-olay-00001162"
         }
       ],
       "notes": [],
       "created_at": "2026-12-22T11:47:59.389Z",
-      "updated_at": "2026-12-22T11:47:59.389Z",
+      "updated_at": "2026-12-23T15:52:07.174Z",
       "created_by": "Musmur0606",
       "updated_by": "Musmur0606"
     },
@@ -80819,6 +80829,77 @@
         "notes": [],
         "created_at": "2026-12-23T15:51:15.054Z",
         "updated_at": "2026-12-23T15:51:15.054Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      }
+    },
+    {
+      "id": "kavram-olay-00001162",
+      "type": "enrich",
+      "at": "2026-12-23T15:52:07.174Z",
+      "actor": "Musmur0606",
+      "record_id": "kavram-00000845",
+      "note": "",
+      "source": {
+        "verse": "3.108",
+        "start": 88,
+        "end": 98,
+        "origin": "admin_selection",
+        "text_field": "arh"
+      },
+      "before": {
+        "id": "kavram-00000845",
+        "arabic_text": "عَالَمٖينَ",
+        "search_key": "عالمين",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "3.96",
+            "start": 80,
+            "end": 90,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-22T11:47:59.389Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00001103"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-12-22T11:47:59.389Z",
+        "updated_at": "2026-12-22T11:47:59.389Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      },
+      "after": {
+        "id": "kavram-00000845",
+        "arabic_text": "عَالَمٖينَ",
+        "search_key": "عالمين",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "3.96",
+            "start": 80,
+            "end": 90,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-22T11:47:59.389Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00001103"
+          },
+          {
+            "verse": "3.108",
+            "start": 88,
+            "end": 98,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-23T15:52:07.174Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00001162"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-12-22T11:47:59.389Z",
+        "updated_at": "2026-12-23T15:52:07.174Z",
         "created_by": "Musmur0606",
         "updated_by": "Musmur0606"
       }

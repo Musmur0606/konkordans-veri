@@ -5,7 +5,7 @@
     "automatic": false
   },
   "created_at": "2026-11-07T19:11:54.000Z",
-  "updated_at": "2026-12-23T17:30:39.864Z",
+  "updated_at": "2026-12-23T17:31:02.906Z",
   "records": [
     {
       "id": "kavram-00000001",
@@ -12799,11 +12799,21 @@
           "added_at": "2026-12-05T16:35:49.155Z",
           "added_by": "Musmur0606",
           "event_id": "kavram-olay-00000607"
+        },
+        {
+          "verse": "3.114",
+          "start": 24,
+          "end": 43,
+          "origin": "admin_selection",
+          "text_field": "arh",
+          "added_at": "2026-12-23T17:31:02.906Z",
+          "added_by": "Musmur0606",
+          "event_id": "kavram-olay-00001188"
         }
       ],
       "notes": [],
       "created_at": "2026-12-05T16:35:49.155Z",
-      "updated_at": "2026-12-05T16:35:49.155Z",
+      "updated_at": "2026-12-23T17:31:02.906Z",
       "created_by": "Musmur0606",
       "updated_by": "Musmur0606"
     },
@@ -82663,6 +82673,77 @@
         "notes": [],
         "created_at": "2026-12-23T17:30:39.864Z",
         "updated_at": "2026-12-23T17:30:39.864Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      }
+    },
+    {
+      "id": "kavram-olay-00001188",
+      "type": "enrich",
+      "at": "2026-12-23T17:31:02.906Z",
+      "actor": "Musmur0606",
+      "record_id": "kavram-00000470",
+      "note": "",
+      "source": {
+        "verse": "3.114",
+        "start": 24,
+        "end": 43,
+        "origin": "admin_selection",
+        "text_field": "arh"
+      },
+      "before": {
+        "id": "kavram-00000470",
+        "arabic_text": "الْيَوْمِ الْاٰخِرِ",
+        "search_key": "اليوم الاخر",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "4.162",
+            "start": 208,
+            "end": 227,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-05T16:35:49.155Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000607"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-12-05T16:35:49.155Z",
+        "updated_at": "2026-12-05T16:35:49.155Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      },
+      "after": {
+        "id": "kavram-00000470",
+        "arabic_text": "الْيَوْمِ الْاٰخِرِ",
+        "search_key": "اليوم الاخر",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "4.162",
+            "start": 208,
+            "end": 227,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-05T16:35:49.155Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000607"
+          },
+          {
+            "verse": "3.114",
+            "start": 24,
+            "end": 43,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-23T17:31:02.906Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00001188"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-12-05T16:35:49.155Z",
+        "updated_at": "2026-12-23T17:31:02.906Z",
         "created_by": "Musmur0606",
         "updated_by": "Musmur0606"
       }

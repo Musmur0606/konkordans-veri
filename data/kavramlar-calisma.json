@@ -5,7 +5,7 @@
     "automatic": false
   },
   "created_at": "2026-11-07T19:11:54.000Z",
-  "updated_at": "2026-12-23T13:01:52.161Z",
+  "updated_at": "2026-12-23T13:02:39.861Z",
   "records": [
     {
       "id": "kavram-00000001",
@@ -14246,11 +14246,21 @@
           "added_at": "2026-12-06T16:11:25.659Z",
           "added_by": "Musmur0606",
           "event_id": "kavram-olay-00000688"
+        },
+        {
+          "verse": "3.103",
+          "start": 268,
+          "end": 285,
+          "origin": "admin_selection",
+          "text_field": "arh",
+          "added_at": "2026-12-23T13:02:39.861Z",
+          "added_by": "Musmur0606",
+          "event_id": "kavram-olay-00001135"
         }
       ],
       "notes": [],
       "created_at": "2026-12-06T16:11:25.659Z",
-      "updated_at": "2026-12-06T16:11:25.659Z",
+      "updated_at": "2026-12-23T13:02:39.861Z",
       "created_by": "Musmur0606",
       "updated_by": "Musmur0606"
     },
@@ -78971,6 +78981,77 @@
         "notes": [],
         "created_at": "2026-12-23T13:01:52.161Z",
         "updated_at": "2026-12-23T13:01:52.161Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      }
+    },
+    {
+      "id": "kavram-olay-00001135",
+      "type": "enrich",
+      "at": "2026-12-23T13:02:39.861Z",
+      "actor": "Musmur0606",
+      "record_id": "kavram-00000529",
+      "note": "",
+      "source": {
+        "verse": "3.103",
+        "start": 268,
+        "end": 285,
+        "origin": "admin_selection",
+        "text_field": "arh"
+      },
+      "before": {
+        "id": "kavram-00000529",
+        "arabic_text": "يُبَيِّنُ اللّٰهُ",
+        "search_key": "يبين الله",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "4.176",
+            "start": 335,
+            "end": 352,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-06T16:11:25.659Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000688"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-12-06T16:11:25.659Z",
+        "updated_at": "2026-12-06T16:11:25.659Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      },
+      "after": {
+        "id": "kavram-00000529",
+        "arabic_text": "يُبَيِّنُ اللّٰهُ",
+        "search_key": "يبين الله",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "4.176",
+            "start": 335,
+            "end": 352,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-06T16:11:25.659Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000688"
+          },
+          {
+            "verse": "3.103",
+            "start": 268,
+            "end": 285,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-23T13:02:39.861Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00001135"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-12-06T16:11:25.659Z",
+        "updated_at": "2026-12-23T13:02:39.861Z",
         "created_by": "Musmur0606",
         "updated_by": "Musmur0606"
       }

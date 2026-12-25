@@ -5,7 +5,7 @@
     "automatic": false
   },
   "created_at": "2026-11-07T19:11:54.000Z",
-  "updated_at": "2026-12-25T18:26:01.496Z",
+  "updated_at": "2026-12-25T18:27:02.335Z",
   "records": [
     {
       "id": "kavram-00000001",
@@ -20546,11 +20546,21 @@
           "added_at": "2026-12-19T15:46:36.590Z",
           "added_by": "Musmur0606",
           "event_id": "kavram-olay-00001027"
+        },
+        {
+          "verse": "3.135",
+          "start": 189,
+          "end": 207,
+          "origin": "admin_selection",
+          "text_field": "arh",
+          "added_at": "2026-12-25T18:27:02.335Z",
+          "added_by": "Musmur0606",
+          "event_id": "kavram-olay-00001271"
         }
       ],
       "notes": [],
       "created_at": "2026-12-17T16:18:44.559Z",
-      "updated_at": "2026-12-19T15:46:36.590Z",
+      "updated_at": "2026-12-25T18:27:02.335Z",
       "created_by": "Musmur0606",
       "updated_by": "Musmur0606"
     },
@@ -88501,6 +88511,97 @@
         "notes": [],
         "created_at": "2026-12-25T18:26:01.496Z",
         "updated_at": "2026-12-25T18:26:01.496Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      }
+    },
+    {
+      "id": "kavram-olay-00001271",
+      "type": "enrich",
+      "at": "2026-12-25T18:27:02.335Z",
+      "actor": "Musmur0606",
+      "record_id": "kavram-00000779",
+      "note": "",
+      "source": {
+        "verse": "3.135",
+        "start": 189,
+        "end": 207,
+        "origin": "admin_selection",
+        "text_field": "arh"
+      },
+      "before": {
+        "id": "kavram-00000779",
+        "arabic_text": "وَهُمْ يَعْلَمُونَ",
+        "search_key": "وهم يعلمون",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "3.75",
+            "start": 286,
+            "end": 304,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-17T16:18:44.559Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00001011"
+          },
+          {
+            "verse": "3.78",
+            "start": 228,
+            "end": 246,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-19T15:46:36.590Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00001027"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-12-17T16:18:44.559Z",
+        "updated_at": "2026-12-19T15:46:36.590Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      },
+      "after": {
+        "id": "kavram-00000779",
+        "arabic_text": "وَهُمْ يَعْلَمُونَ",
+        "search_key": "وهم يعلمون",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "3.75",
+            "start": 286,
+            "end": 304,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-17T16:18:44.559Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00001011"
+          },
+          {
+            "verse": "3.78",
+            "start": 228,
+            "end": 246,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-19T15:46:36.590Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00001027"
+          },
+          {
+            "verse": "3.135",
+            "start": 189,
+            "end": 207,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-25T18:27:02.335Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00001271"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-12-17T16:18:44.559Z",
+        "updated_at": "2026-12-25T18:27:02.335Z",
         "created_by": "Musmur0606",
         "updated_by": "Musmur0606"
       }

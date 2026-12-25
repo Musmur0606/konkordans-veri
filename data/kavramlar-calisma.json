@@ -5,7 +5,7 @@
     "automatic": false
   },
   "created_at": "2026-11-07T19:11:54.000Z",
-  "updated_at": "2026-12-25T11:23:25.158Z",
+  "updated_at": "2026-12-25T13:14:45.194Z",
   "records": [
     {
       "id": "kavram-00000001",
@@ -7318,11 +7318,21 @@
           "added_at": "2026-11-22T16:25:04.620Z",
           "added_by": "Musmur0606",
           "event_id": "kavram-olay-00000293"
+        },
+        {
+          "verse": "3.120",
+          "start": 18,
+          "end": 27,
+          "origin": "admin_selection",
+          "text_field": "arh",
+          "added_at": "2026-12-25T13:14:45.194Z",
+          "added_by": "Musmur0606",
+          "event_id": "kavram-olay-00001219"
         }
       ],
       "notes": [],
       "created_at": "2026-11-22T16:25:04.620Z",
-      "updated_at": "2026-11-22T16:25:04.620Z",
+      "updated_at": "2026-12-25T13:14:45.194Z",
       "created_by": "Musmur0606",
       "updated_by": "Musmur0606"
     },
@@ -84777,6 +84787,77 @@
         "notes": [],
         "created_at": "2026-12-25T11:23:25.158Z",
         "updated_at": "2026-12-25T11:23:25.158Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      }
+    },
+    {
+      "id": "kavram-olay-00001219",
+      "type": "enrich",
+      "at": "2026-12-25T13:14:45.194Z",
+      "actor": "Musmur0606",
+      "record_id": "kavram-00000253",
+      "note": "",
+      "source": {
+        "verse": "3.120",
+        "start": 18,
+        "end": 27,
+        "origin": "admin_selection",
+        "text_field": "arh"
+      },
+      "before": {
+        "id": "kavram-00000253",
+        "arabic_text": "حَسَنَةٌ ",
+        "search_key": "حسنة",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "4.78",
+            "start": 102,
+            "end": 111,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-11-22T16:25:04.620Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000293"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-11-22T16:25:04.620Z",
+        "updated_at": "2026-11-22T16:25:04.620Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      },
+      "after": {
+        "id": "kavram-00000253",
+        "arabic_text": "حَسَنَةٌ ",
+        "search_key": "حسنة",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "4.78",
+            "start": 102,
+            "end": 111,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-11-22T16:25:04.620Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000293"
+          },
+          {
+            "verse": "3.120",
+            "start": 18,
+            "end": 27,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-25T13:14:45.194Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00001219"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-11-22T16:25:04.620Z",
+        "updated_at": "2026-12-25T13:14:45.194Z",
         "created_by": "Musmur0606",
         "updated_by": "Musmur0606"
       }

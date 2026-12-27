@@ -5,7 +5,7 @@
     "automatic": false
   },
   "created_at": "2026-11-07T19:11:54.000Z",
-  "updated_at": "2026-12-27T16:12:14.486Z",
+  "updated_at": "2026-12-27T16:12:39.460Z",
   "records": [
     {
       "id": "kavram-00000001",
@@ -11429,11 +11429,21 @@
           "added_at": "2026-12-01T16:13:10.471Z",
           "added_by": "Musmur0606",
           "event_id": "kavram-olay-00000515"
+        },
+        {
+          "verse": "3.140",
+          "start": 175,
+          "end": 185,
+          "origin": "admin_selection",
+          "text_field": "arh",
+          "added_at": "2026-12-27T16:12:39.460Z",
+          "added_by": "Musmur0606",
+          "event_id": "kavram-olay-00001292"
         }
       ],
       "notes": [],
       "created_at": "2026-12-01T16:13:10.471Z",
-      "updated_at": "2026-12-01T16:13:10.471Z",
+      "updated_at": "2026-12-27T16:12:39.460Z",
       "created_by": "Musmur0606",
       "updated_by": "Musmur0606"
     },
@@ -89977,6 +89987,77 @@
         "notes": [],
         "created_at": "2026-12-27T16:12:14.486Z",
         "updated_at": "2026-12-27T16:12:14.486Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      }
+    },
+    {
+      "id": "kavram-olay-00001292",
+      "type": "enrich",
+      "at": "2026-12-27T16:12:39.460Z",
+      "actor": "Musmur0606",
+      "record_id": "kavram-00000410",
+      "note": "",
+      "source": {
+        "verse": "3.140",
+        "start": 175,
+        "end": 185,
+        "origin": "admin_selection",
+        "text_field": "arh"
+      },
+      "before": {
+        "id": "kavram-00000410",
+        "arabic_text": "شُهَدَاءَ ",
+        "search_key": "شهداء",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "4.135",
+            "start": 64,
+            "end": 74,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-01T16:13:10.471Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000515"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-12-01T16:13:10.471Z",
+        "updated_at": "2026-12-01T16:13:10.471Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      },
+      "after": {
+        "id": "kavram-00000410",
+        "arabic_text": "شُهَدَاءَ ",
+        "search_key": "شهداء",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "4.135",
+            "start": 64,
+            "end": 74,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-01T16:13:10.471Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000515"
+          },
+          {
+            "verse": "3.140",
+            "start": 175,
+            "end": 185,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-27T16:12:39.460Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00001292"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-12-01T16:13:10.471Z",
+        "updated_at": "2026-12-27T16:12:39.460Z",
         "created_by": "Musmur0606",
         "updated_by": "Musmur0606"
       }

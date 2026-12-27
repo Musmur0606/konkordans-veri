@@ -5,7 +5,7 @@
     "automatic": false
   },
   "created_at": "2026-11-07T19:11:54.000Z",
-  "updated_at": "2026-12-27T16:13:01.107Z",
+  "updated_at": "2026-12-27T16:13:18.413Z",
   "records": [
     {
       "id": "kavram-00000001",
@@ -19304,11 +19304,21 @@
           "added_at": "2026-12-15T15:35:05.493Z",
           "added_by": "Musmur0606",
           "event_id": "kavram-olay-00000940"
+        },
+        {
+          "verse": "3.140",
+          "start": 207,
+          "end": 220,
+          "origin": "admin_selection",
+          "text_field": "arh",
+          "added_at": "2026-12-27T16:13:18.413Z",
+          "added_by": "Musmur0606",
+          "event_id": "kavram-olay-00001294"
         }
       ],
       "notes": [],
       "created_at": "2026-12-15T15:35:05.493Z",
-      "updated_at": "2026-12-15T15:35:05.493Z",
+      "updated_at": "2026-12-27T16:13:18.413Z",
       "created_by": "Musmur0606",
       "updated_by": "Musmur0606"
     },
@@ -90139,6 +90149,77 @@
         "notes": [],
         "created_at": "2026-12-15T15:34:40.386Z",
         "updated_at": "2026-12-27T16:13:01.107Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      }
+    },
+    {
+      "id": "kavram-olay-00001294",
+      "type": "enrich",
+      "at": "2026-12-27T16:13:18.413Z",
+      "actor": "Musmur0606",
+      "record_id": "kavram-00000725",
+      "note": "",
+      "source": {
+        "verse": "3.140",
+        "start": 207,
+        "end": 220,
+        "origin": "admin_selection",
+        "text_field": "arh"
+      },
+      "before": {
+        "id": "kavram-00000725",
+        "arabic_text": "الظَّالِمٖينَ",
+        "search_key": "الظالمين",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "3.57",
+            "start": 102,
+            "end": 115,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-15T15:35:05.493Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000940"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-12-15T15:35:05.493Z",
+        "updated_at": "2026-12-15T15:35:05.493Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      },
+      "after": {
+        "id": "kavram-00000725",
+        "arabic_text": "الظَّالِمٖينَ",
+        "search_key": "الظالمين",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "3.57",
+            "start": 102,
+            "end": 115,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-15T15:35:05.493Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000940"
+          },
+          {
+            "verse": "3.140",
+            "start": 207,
+            "end": 220,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-27T16:13:18.413Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00001294"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-12-15T15:35:05.493Z",
+        "updated_at": "2026-12-27T16:13:18.413Z",
         "created_by": "Musmur0606",
         "updated_by": "Musmur0606"
       }

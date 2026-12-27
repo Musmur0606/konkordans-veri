@@ -5,7 +5,7 @@
     "automatic": false
   },
   "created_at": "2026-11-07T19:11:54.000Z",
-  "updated_at": "2026-12-27T15:56:53.278Z",
+  "updated_at": "2026-12-27T15:58:21.080Z",
   "records": [
     {
       "id": "kavram-00000001",
@@ -18583,11 +18583,21 @@
           "added_at": "2026-12-14T15:33:46.531Z",
           "added_by": "Musmur0606",
           "event_id": "kavram-olay-00000906"
+        },
+        {
+          "verse": "3.139",
+          "start": 57,
+          "end": 82,
+          "origin": "admin_selection",
+          "text_field": "arh",
+          "added_at": "2026-12-27T15:58:21.080Z",
+          "added_by": "Musmur0606",
+          "event_id": "kavram-olay-00001289"
         }
       ],
       "notes": [],
       "created_at": "2026-12-14T15:33:46.531Z",
-      "updated_at": "2026-12-14T15:33:46.531Z",
+      "updated_at": "2026-12-27T15:58:21.080Z",
       "created_by": "Musmur0606",
       "updated_by": "Musmur0606"
     },
@@ -89772,6 +89782,77 @@
         "notes": [],
         "created_at": "2026-12-27T15:56:53.278Z",
         "updated_at": "2026-12-27T15:56:53.278Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      }
+    },
+    {
+      "id": "kavram-olay-00001289",
+      "type": "enrich",
+      "at": "2026-12-27T15:58:21.080Z",
+      "actor": "Musmur0606",
+      "record_id": "kavram-00000698",
+      "note": "",
+      "source": {
+        "verse": "3.139",
+        "start": 57,
+        "end": 82,
+        "origin": "admin_selection",
+        "text_field": "arh"
+      },
+      "before": {
+        "id": "kavram-00000698",
+        "arabic_text": "اِنْ كُنْتُمْ مُؤْمِنٖينَ",
+        "search_key": "ان كنتم مؤمنين",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "3.49",
+            "start": 369,
+            "end": 394,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-14T15:33:46.531Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000906"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-12-14T15:33:46.531Z",
+        "updated_at": "2026-12-14T15:33:46.531Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      },
+      "after": {
+        "id": "kavram-00000698",
+        "arabic_text": "اِنْ كُنْتُمْ مُؤْمِنٖينَ",
+        "search_key": "ان كنتم مؤمنين",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "3.49",
+            "start": 369,
+            "end": 394,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-14T15:33:46.531Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00000906"
+          },
+          {
+            "verse": "3.139",
+            "start": 57,
+            "end": 82,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-27T15:58:21.080Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00001289"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-12-14T15:33:46.531Z",
+        "updated_at": "2026-12-27T15:58:21.080Z",
         "created_by": "Musmur0606",
         "updated_by": "Musmur0606"
       }

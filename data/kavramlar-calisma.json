@@ -5,7 +5,7 @@
     "automatic": false
   },
   "created_at": "2026-11-07T19:11:54.000Z",
-  "updated_at": "2026-12-28T11:33:40.680Z",
+  "updated_at": "2026-12-28T11:34:00.861Z",
   "records": [
     {
       "id": "kavram-00000001",
@@ -25005,11 +25005,21 @@
           "added_at": "2026-12-28T10:46:48.017Z",
           "added_by": "Musmur0606",
           "event_id": "kavram-olay-00001315"
+        },
+        {
+          "verse": "3.148",
+          "start": 70,
+          "end": 85,
+          "origin": "admin_selection",
+          "text_field": "arh",
+          "added_at": "2026-12-28T11:34:00.861Z",
+          "added_by": "Musmur0606",
+          "event_id": "kavram-olay-00001326"
         }
       ],
       "notes": [],
       "created_at": "2026-12-25T18:07:26.536Z",
-      "updated_at": "2026-12-28T10:46:48.017Z",
+      "updated_at": "2026-12-28T11:34:00.861Z",
       "created_by": "Musmur0606",
       "updated_by": "Musmur0606"
     },
@@ -92534,6 +92544,97 @@
         "notes": [],
         "created_at": "2026-12-28T11:33:40.680Z",
         "updated_at": "2026-12-28T11:33:40.680Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      }
+    },
+    {
+      "id": "kavram-olay-00001326",
+      "type": "enrich",
+      "at": "2026-12-28T11:34:00.861Z",
+      "actor": "Musmur0606",
+      "record_id": "kavram-00000962",
+      "note": "",
+      "source": {
+        "verse": "3.148",
+        "start": 70,
+        "end": 85,
+        "origin": "admin_selection",
+        "text_field": "arh"
+      },
+      "before": {
+        "id": "kavram-00000962",
+        "arabic_text": "اللّٰهُ يُحِبُّ",
+        "search_key": "الله يحب",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "3.134",
+            "start": 109,
+            "end": 124,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-25T18:07:26.536Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00001262"
+          },
+          {
+            "verse": "3.146",
+            "start": 149,
+            "end": 164,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-28T10:46:48.017Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00001315"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-12-25T18:07:26.536Z",
+        "updated_at": "2026-12-28T10:46:48.017Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      },
+      "after": {
+        "id": "kavram-00000962",
+        "arabic_text": "اللّٰهُ يُحِبُّ",
+        "search_key": "الله يحب",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "3.134",
+            "start": 109,
+            "end": 124,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-25T18:07:26.536Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00001262"
+          },
+          {
+            "verse": "3.146",
+            "start": 149,
+            "end": 164,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-28T10:46:48.017Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00001315"
+          },
+          {
+            "verse": "3.148",
+            "start": 70,
+            "end": 85,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-28T11:34:00.861Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00001326"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-12-25T18:07:26.536Z",
+        "updated_at": "2026-12-28T11:34:00.861Z",
         "created_by": "Musmur0606",
         "updated_by": "Musmur0606"
       }

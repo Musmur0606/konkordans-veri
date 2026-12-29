@@ -5,7 +5,7 @@
     "automatic": false
   },
   "created_at": "2026-11-07T19:11:54.000Z",
-  "updated_at": "2026-12-29T18:00:20.414Z",
+  "updated_at": "2026-12-29T18:00:49.565Z",
   "records": [
     {
       "id": "kavram-00000001",
@@ -27841,11 +27841,21 @@
           "added_at": "2026-12-29T17:03:05.204Z",
           "added_by": "Musmur0606",
           "event_id": "kavram-olay-00001415"
+        },
+        {
+          "verse": "3.174",
+          "start": 16,
+          "end": 24,
+          "origin": "admin_selection",
+          "text_field": "arh",
+          "added_at": "2026-12-29T18:00:49.565Z",
+          "added_by": "Musmur0606",
+          "event_id": "kavram-olay-00001428"
         }
       ],
       "notes": [],
       "created_at": "2026-12-29T17:03:05.204Z",
-      "updated_at": "2026-12-29T17:03:05.204Z",
+      "updated_at": "2026-12-29T18:00:49.565Z",
       "created_by": "Musmur0606",
       "updated_by": "Musmur0606"
     },
@@ -99629,6 +99639,77 @@
         "notes": [],
         "created_at": "2026-12-29T18:00:20.414Z",
         "updated_at": "2026-12-29T18:00:20.414Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      }
+    },
+    {
+      "id": "kavram-olay-00001428",
+      "type": "enrich",
+      "at": "2026-12-29T18:00:49.565Z",
+      "actor": "Musmur0606",
+      "record_id": "kavram-00001074",
+      "note": "",
+      "source": {
+        "verse": "3.174",
+        "start": 16,
+        "end": 24,
+        "origin": "admin_selection",
+        "text_field": "arh"
+      },
+      "before": {
+        "id": "kavram-00001074",
+        "arabic_text": "نِعْمَةٍ",
+        "search_key": "نعمة",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "3.171",
+            "start": 18,
+            "end": 26,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-29T17:03:05.204Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00001415"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-12-29T17:03:05.204Z",
+        "updated_at": "2026-12-29T17:03:05.204Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      },
+      "after": {
+        "id": "kavram-00001074",
+        "arabic_text": "نِعْمَةٍ",
+        "search_key": "نعمة",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "3.171",
+            "start": 18,
+            "end": 26,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-29T17:03:05.204Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00001415"
+          },
+          {
+            "verse": "3.174",
+            "start": 16,
+            "end": 24,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-29T18:00:49.565Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00001428"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-12-29T17:03:05.204Z",
+        "updated_at": "2026-12-29T18:00:49.565Z",
         "created_by": "Musmur0606",
         "updated_by": "Musmur0606"
       }

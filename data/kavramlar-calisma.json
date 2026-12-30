@@ -5,7 +5,7 @@
     "automatic": false
   },
   "created_at": "2026-11-07T19:11:54.000Z",
-  "updated_at": "2026-12-30T15:36:34.241Z",
+  "updated_at": "2026-12-30T15:37:17.040Z",
   "records": [
     {
       "id": "kavram-00000001",
@@ -23170,11 +23170,21 @@
           "added_at": "2026-12-23T15:15:24.474Z",
           "added_by": "Musmur0606",
           "event_id": "kavram-olay-00001147"
+        },
+        {
+          "verse": "3.176",
+          "start": 166,
+          "end": 181,
+          "origin": "admin_selection",
+          "text_field": "arh",
+          "added_at": "2026-12-30T15:37:17.040Z",
+          "added_by": "Musmur0606",
+          "event_id": "kavram-olay-00001438"
         }
       ],
       "notes": [],
       "created_at": "2026-12-23T15:15:24.474Z",
-      "updated_at": "2026-12-23T15:15:24.474Z",
+      "updated_at": "2026-12-30T15:37:17.040Z",
       "created_by": "Musmur0606",
       "updated_by": "Musmur0606"
     },
@@ -100365,6 +100375,77 @@
         "notes": [],
         "created_at": "2026-12-30T15:36:34.241Z",
         "updated_at": "2026-12-30T15:36:34.241Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      }
+    },
+    {
+      "id": "kavram-olay-00001438",
+      "type": "enrich",
+      "at": "2026-12-30T15:37:17.040Z",
+      "actor": "Musmur0606",
+      "record_id": "kavram-00000877",
+      "note": "",
+      "source": {
+        "verse": "3.176",
+        "start": 166,
+        "end": 181,
+        "origin": "admin_selection",
+        "text_field": "arh"
+      },
+      "before": {
+        "id": "kavram-00000877",
+        "arabic_text": "عَذَابٌ عَظٖيمٌ",
+        "search_key": "عذاب عظيم",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "3.105",
+            "start": 113,
+            "end": 128,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-23T15:15:24.474Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00001147"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-12-23T15:15:24.474Z",
+        "updated_at": "2026-12-23T15:15:24.474Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      },
+      "after": {
+        "id": "kavram-00000877",
+        "arabic_text": "عَذَابٌ عَظٖيمٌ",
+        "search_key": "عذاب عظيم",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "3.105",
+            "start": 113,
+            "end": 128,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-23T15:15:24.474Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00001147"
+          },
+          {
+            "verse": "3.176",
+            "start": 166,
+            "end": 181,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-30T15:37:17.040Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00001438"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-12-23T15:15:24.474Z",
+        "updated_at": "2026-12-30T15:37:17.040Z",
         "created_by": "Musmur0606",
         "updated_by": "Musmur0606"
       }

@@ -5,7 +5,7 @@
     "automatic": false
   },
   "created_at": "2026-11-07T19:11:54.000Z",
-  "updated_at": "2026-12-31T17:55:56.204Z",
+  "updated_at": "2026-12-31T18:02:26.780Z",
   "records": [
     {
       "id": "kavram-00000001",
@@ -29282,6 +29282,29 @@
       "notes": [],
       "created_at": "2026-12-31T17:55:34.377Z",
       "updated_at": "2026-12-31T17:55:34.377Z",
+      "created_by": "Musmur0606",
+      "updated_by": "Musmur0606"
+    },
+    {
+      "id": "kavram-00001127",
+      "arabic_text": "لِلّٰهِ مُلْكُ السَّمٰوَاتِ وَالْاَرْضِ",
+      "search_key": "لله ملك السموات والارض",
+      "status": "active",
+      "sources": [
+        {
+          "verse": "3.189",
+          "start": 2,
+          "end": 41,
+          "origin": "admin_selection",
+          "text_field": "arh",
+          "added_at": "2026-12-31T18:02:26.780Z",
+          "added_by": "Musmur0606",
+          "event_id": "kavram-olay-00001493"
+        }
+      ],
+      "notes": [],
+      "created_at": "2026-12-31T18:02:26.780Z",
+      "updated_at": "2026-12-31T18:02:26.780Z",
       "created_by": "Musmur0606",
       "updated_by": "Musmur0606"
     }
@@ -104575,6 +104598,45 @@
         "notes": [],
         "created_at": "2026-12-19T15:25:35.838Z",
         "updated_at": "2026-12-31T17:55:56.204Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      }
+    },
+    {
+      "id": "kavram-olay-00001493",
+      "type": "add",
+      "at": "2026-12-31T18:02:26.780Z",
+      "actor": "Musmur0606",
+      "record_id": "kavram-00001127",
+      "note": "",
+      "source": {
+        "verse": "3.189",
+        "start": 2,
+        "end": 41,
+        "origin": "admin_selection",
+        "text_field": "arh"
+      },
+      "before": null,
+      "after": {
+        "id": "kavram-00001127",
+        "arabic_text": "لِلّٰهِ مُلْكُ السَّمٰوَاتِ وَالْاَرْضِ",
+        "search_key": "لله ملك السموات والارض",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "3.189",
+            "start": 2,
+            "end": 41,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-31T18:02:26.780Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00001493"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-12-31T18:02:26.780Z",
+        "updated_at": "2026-12-31T18:02:26.780Z",
         "created_by": "Musmur0606",
         "updated_by": "Musmur0606"
       }

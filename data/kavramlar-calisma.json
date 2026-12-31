@@ -5,7 +5,7 @@
     "automatic": false
   },
   "created_at": "2026-11-07T19:11:54.000Z",
-  "updated_at": "2026-12-31T17:34:19.731Z",
+  "updated_at": "2026-12-31T17:34:38.774Z",
   "records": [
     {
       "id": "kavram-00000001",
@@ -21087,11 +21087,21 @@
           "added_at": "2026-12-19T15:20:55.012Z",
           "added_by": "Musmur0606",
           "event_id": "kavram-olay-00001019"
+        },
+        {
+          "verse": "3.187",
+          "start": 157,
+          "end": 173,
+          "origin": "admin_selection",
+          "text_field": "arh",
+          "added_at": "2026-12-31T17:34:38.774Z",
+          "added_by": "Musmur0606",
+          "event_id": "kavram-olay-00001489"
         }
       ],
       "notes": [],
       "created_at": "2026-12-19T15:20:55.012Z",
-      "updated_at": "2026-12-19T15:20:55.012Z",
+      "updated_at": "2026-12-31T17:34:38.774Z",
       "created_by": "Musmur0606",
       "updated_by": "Musmur0606"
     },
@@ -104230,6 +104240,77 @@
         "notes": [],
         "created_at": "2026-12-31T17:34:19.731Z",
         "updated_at": "2026-12-31T17:34:19.731Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      }
+    },
+    {
+      "id": "kavram-olay-00001489",
+      "type": "enrich",
+      "at": "2026-12-31T17:34:38.774Z",
+      "actor": "Musmur0606",
+      "record_id": "kavram-00000786",
+      "note": "",
+      "source": {
+        "verse": "3.187",
+        "start": 157,
+        "end": 173,
+        "origin": "admin_selection",
+        "text_field": "arh"
+      },
+      "before": {
+        "id": "kavram-00000786",
+        "arabic_text": "ثَمَنًا قَلٖيلًا",
+        "search_key": "ثمنا قليلا",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "3.77",
+            "start": 61,
+            "end": 77,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-19T15:20:55.012Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00001019"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-12-19T15:20:55.012Z",
+        "updated_at": "2026-12-19T15:20:55.012Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      },
+      "after": {
+        "id": "kavram-00000786",
+        "arabic_text": "ثَمَنًا قَلٖيلًا",
+        "search_key": "ثمنا قليلا",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "3.77",
+            "start": 61,
+            "end": 77,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-19T15:20:55.012Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00001019"
+          },
+          {
+            "verse": "3.187",
+            "start": 157,
+            "end": 173,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-31T17:34:38.774Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00001489"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-12-19T15:20:55.012Z",
+        "updated_at": "2026-12-31T17:34:38.774Z",
         "created_by": "Musmur0606",
         "updated_by": "Musmur0606"
       }

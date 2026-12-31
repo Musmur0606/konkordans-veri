@@ -5,7 +5,7 @@
     "automatic": false
   },
   "created_at": "2026-11-07T19:11:54.000Z",
-  "updated_at": "2026-12-31T18:02:26.780Z",
+  "updated_at": "2026-12-31T18:03:07.071Z",
   "records": [
     {
       "id": "kavram-00000001",
@@ -27699,11 +27699,21 @@
           "added_at": "2026-12-29T15:24:27.838Z",
           "added_by": "Musmur0606",
           "event_id": "kavram-olay-00001393"
+        },
+        {
+          "verse": "3.189",
+          "start": 52,
+          "end": 78,
+          "origin": "admin_selection",
+          "text_field": "arh",
+          "added_at": "2026-12-31T18:03:07.071Z",
+          "added_by": "Musmur0606",
+          "event_id": "kavram-olay-00001494"
         }
       ],
       "notes": [],
       "created_at": "2026-12-29T15:24:27.838Z",
-      "updated_at": "2026-12-29T15:24:27.838Z",
+      "updated_at": "2026-12-31T18:03:07.071Z",
       "created_by": "Musmur0606",
       "updated_by": "Musmur0606"
     },
@@ -104637,6 +104647,77 @@
         "notes": [],
         "created_at": "2026-12-31T18:02:26.780Z",
         "updated_at": "2026-12-31T18:02:26.780Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      }
+    },
+    {
+      "id": "kavram-olay-00001494",
+      "type": "enrich",
+      "at": "2026-12-31T18:03:07.071Z",
+      "actor": "Musmur0606",
+      "record_id": "kavram-00001060",
+      "note": "",
+      "source": {
+        "verse": "3.189",
+        "start": 52,
+        "end": 78,
+        "origin": "admin_selection",
+        "text_field": "arh"
+      },
+      "before": {
+        "id": "kavram-00001060",
+        "arabic_text": "عَلٰى كُلِّ شَیْءٍ قَدٖيرٌ",
+        "search_key": "على كل شیء قدير",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "3.165",
+            "start": 134,
+            "end": 160,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-29T15:24:27.838Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00001393"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-12-29T15:24:27.838Z",
+        "updated_at": "2026-12-29T15:24:27.838Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      },
+      "after": {
+        "id": "kavram-00001060",
+        "arabic_text": "عَلٰى كُلِّ شَیْءٍ قَدٖيرٌ",
+        "search_key": "على كل شیء قدير",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "3.165",
+            "start": 134,
+            "end": 160,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-29T15:24:27.838Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00001393"
+          },
+          {
+            "verse": "3.189",
+            "start": 52,
+            "end": 78,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2026-12-31T18:03:07.071Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00001494"
+          }
+        ],
+        "notes": [],
+        "created_at": "2026-12-29T15:24:27.838Z",
+        "updated_at": "2026-12-31T18:03:07.071Z",
         "created_by": "Musmur0606",
         "updated_by": "Musmur0606"
       }

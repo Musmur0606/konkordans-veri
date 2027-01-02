@@ -5,7 +5,7 @@
     "automatic": false
   },
   "created_at": "2026-11-07T19:11:54.000Z",
-  "updated_at": "2027-01-02T17:37:24.057Z",
+  "updated_at": "2027-01-02T17:55:17.270Z",
   "records": [
     {
       "id": "kavram-00000001",
@@ -29883,11 +29883,21 @@
           "added_at": "2027-01-02T15:40:42.007Z",
           "added_by": "Musmur0606",
           "event_id": "kavram-olay-00001524"
+        },
+        {
+          "verse": "2.5",
+          "start": 16,
+          "end": 22,
+          "origin": "admin_selection",
+          "text_field": "arh",
+          "added_at": "2027-01-02T17:55:17.270Z",
+          "added_by": "Musmur0606",
+          "event_id": "kavram-olay-00001531"
         }
       ],
       "notes": [],
       "created_at": "2027-01-02T15:40:42.007Z",
-      "updated_at": "2027-01-02T15:40:42.007Z",
+      "updated_at": "2027-01-02T17:55:17.270Z",
       "created_by": "Musmur0606",
       "updated_by": "Musmur0606"
     },
@@ -107254,6 +107264,77 @@
         "notes": [],
         "created_at": "2027-01-02T17:37:24.057Z",
         "updated_at": "2027-01-02T17:37:24.057Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      }
+    },
+    {
+      "id": "kavram-olay-00001531",
+      "type": "enrich",
+      "at": "2027-01-02T17:55:17.270Z",
+      "actor": "Musmur0606",
+      "record_id": "kavram-00001148",
+      "note": "",
+      "source": {
+        "verse": "2.5",
+        "start": 16,
+        "end": 22,
+        "origin": "admin_selection",
+        "text_field": "arh"
+      },
+      "before": {
+        "id": "kavram-00001148",
+        "arabic_text": "هُدًى ",
+        "search_key": "هدى",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "2.2",
+            "start": 35,
+            "end": 41,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2027-01-02T15:40:42.007Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00001524"
+          }
+        ],
+        "notes": [],
+        "created_at": "2027-01-02T15:40:42.007Z",
+        "updated_at": "2027-01-02T15:40:42.007Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      },
+      "after": {
+        "id": "kavram-00001148",
+        "arabic_text": "هُدًى ",
+        "search_key": "هدى",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "2.2",
+            "start": 35,
+            "end": 41,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2027-01-02T15:40:42.007Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00001524"
+          },
+          {
+            "verse": "2.5",
+            "start": 16,
+            "end": 22,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2027-01-02T17:55:17.270Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00001531"
+          }
+        ],
+        "notes": [],
+        "created_at": "2027-01-02T15:40:42.007Z",
+        "updated_at": "2027-01-02T17:55:17.270Z",
         "created_by": "Musmur0606",
         "updated_by": "Musmur0606"
       }

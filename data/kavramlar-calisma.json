@@ -5,7 +5,7 @@
     "automatic": false
   },
   "created_at": "2026-11-07T19:11:54.000Z",
-  "updated_at": "2027-01-02T08:25:26.235Z",
+  "updated_at": "2027-01-02T08:26:04.349Z",
   "records": [
     {
       "id": "kavram-00000001",
@@ -29343,11 +29343,21 @@
           "added_at": "2027-01-01T13:27:59.291Z",
           "added_by": "Musmur0606",
           "event_id": "kavram-olay-00001495"
+        },
+        {
+          "verse": "3.191",
+          "start": 92,
+          "end": 123,
+          "origin": "admin_selection",
+          "text_field": "arh",
+          "added_at": "2027-01-02T08:26:04.349Z",
+          "added_by": "Musmur0606",
+          "event_id": "kavram-olay-00001503"
         }
       ],
       "notes": [],
       "created_at": "2027-01-01T13:27:59.291Z",
-      "updated_at": "2027-01-01T13:27:59.291Z",
+      "updated_at": "2027-01-02T08:26:04.349Z",
       "created_by": "Musmur0606",
       "updated_by": "Musmur0606"
     },
@@ -105233,6 +105243,77 @@
         "notes": [],
         "created_at": "2027-01-02T08:25:26.235Z",
         "updated_at": "2027-01-02T08:25:26.235Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      }
+    },
+    {
+      "id": "kavram-olay-00001503",
+      "type": "enrich",
+      "at": "2027-01-02T08:26:04.349Z",
+      "actor": "Musmur0606",
+      "record_id": "kavram-00001128",
+      "note": "",
+      "source": {
+        "verse": "3.191",
+        "start": 92,
+        "end": 123,
+        "origin": "admin_selection",
+        "text_field": "arh"
+      },
+      "before": {
+        "id": "kavram-00001128",
+        "arabic_text": "خَلْقِ السَّمٰوَاتِ وَالْاَرْضِ",
+        "search_key": "خلق السموات والارض",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "3.190",
+            "start": 10,
+            "end": 41,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2027-01-01T13:27:59.291Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00001495"
+          }
+        ],
+        "notes": [],
+        "created_at": "2027-01-01T13:27:59.291Z",
+        "updated_at": "2027-01-01T13:27:59.291Z",
+        "created_by": "Musmur0606",
+        "updated_by": "Musmur0606"
+      },
+      "after": {
+        "id": "kavram-00001128",
+        "arabic_text": "خَلْقِ السَّمٰوَاتِ وَالْاَرْضِ",
+        "search_key": "خلق السموات والارض",
+        "status": "active",
+        "sources": [
+          {
+            "verse": "3.190",
+            "start": 10,
+            "end": 41,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2027-01-01T13:27:59.291Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00001495"
+          },
+          {
+            "verse": "3.191",
+            "start": 92,
+            "end": 123,
+            "origin": "admin_selection",
+            "text_field": "arh",
+            "added_at": "2027-01-02T08:26:04.349Z",
+            "added_by": "Musmur0606",
+            "event_id": "kavram-olay-00001503"
+          }
+        ],
+        "notes": [],
+        "created_at": "2027-01-01T13:27:59.291Z",
+        "updated_at": "2027-01-02T08:26:04.349Z",
         "created_by": "Musmur0606",
         "updated_by": "Musmur0606"
       }
